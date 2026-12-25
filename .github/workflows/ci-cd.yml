@@ -1,0 +1,51 @@
+name: CI / CD — HPC NZ
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  schedule:
+    # Weekly SEO & AI-SEO refresh every Sunday at 02:00 UTC
+    - cron: '0 2 * * 0'
+  workflow_dispatch:
+
+jobs:
+  verify-and-build:
+    name: Test, Sync CMS, Generate SEO & Build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run frontend tests (Vitest)
+        run: npm test
+
+      - name: Fetch Storyblok content (falls back to local site.json)
+        env:
+          STORYBLOK_TOKEN: ${{ secrets.STORYBLOK_TOKEN }}
+          STORYBLOK_VERSION: published
+        run: npm run cms:fetch
+
+      - name: Regenerate SEO & AI-SEO files
+        run: npm run seo:generate
+
+      - name: Build production bundle
+        run: npx tsc -b && npx vite build
+
+      - name: Upload built dist artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: hpc-nz-dist
+          path: dist/
+          retention-days: 7

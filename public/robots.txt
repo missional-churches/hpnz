@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hpcNzDomain9482.example.com/sitemap.xml
+# LLM guide: https://hpcNzDomain9482.example.com/llms.txt

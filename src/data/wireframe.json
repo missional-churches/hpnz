@@ -1,0 +1,28 @@
+{
+  "site": "Hamilton Pentecostal Church (HPC NZ)",
+  "page": "home",
+  "sections": [
+    { "id": "navbar", "component": "Navbar", "variant": "sticky-left-logo" },
+    { "id": "hero", "component": "HeroSection", "variant": "full-width-image" },
+    {
+      "id": "events",
+      "component": "EventsSection",
+      "variant": "light-cards-carousel"
+    },
+    {
+      "id": "vision",
+      "component": "VisionSection",
+      "variant": "centered-statement"
+    },
+    {
+      "id": "live-stream",
+      "component": "LiveStreamSection",
+      "variant": "youtube-2click-facade"
+    },
+    {
+      "id": "footer",
+      "component": "Footer",
+      "variant": "contact-socials-and-cta"
+    }
+  ]
+}

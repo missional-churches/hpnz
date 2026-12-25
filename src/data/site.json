@@ -1,0 +1,213 @@
+{
+  "siteName": "Hamilton Pentecostal Church",
+  "shortName": "HPC NZ",
+  "domain": "https://hpcNzDomain9482.example.com",
+  "description": "Hamilton Pentecostal Church (HPC NZ) — Worship, community, and faith in Hamilton, New Zealand.",
+  "vision": {
+    "heading": "Our Vision",
+    "text": "To love God passionately, build authentic community across Hamilton, and share the hope of Jesus with every generation."
+  },
+  "liveStream": {
+    "heading": "Live Stream Service",
+    "subtitle": "Join us live every Sunday at 10:00 AM NZST.",
+    "youtubeId": "dQw4w9WgXcQ",
+    "channelUrl": "https://www.youtube.com/@hpcNzDomain9482"
+  },
+  "location": {
+    "address": "47 Lewis Street, Glenview, Hamilton 3206",
+    "city": "Hamilton",
+    "region": "Waikato",
+    "country": "New Zealand"
+  },
+  "socials": {
+    "whatsapp": "https://wa.me/64210000000",
+    "instagram": "https://www.instagram.com/hpcNzDomain9482",
+    "youtube": "https://www.youtube.com/@hpcNzDomain9482",
+    "facebook": "https://www.facebook.com/hpcNzDomain9482"
+  },
+  "events": [
+    {
+      "slug": "sunday-worship-service",
+      "day": "27",
+      "month": "DEC",
+      "year": "2026",
+      "title": "Sunday Worship Service",
+      "location": "Main Auditorium, Hamilton",
+      "time": "10:00 AM – 11:45 AM",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program available."
+    },
+    {
+      "slug": "new-years-eve-prayer",
+      "day": "31",
+      "month": "DEC",
+      "year": "2026",
+      "title": "New Year's Eve Prayer Night",
+      "location": "Main Auditorium, Hamilton",
+      "time": "9:00 PM – 12:15 AM",
+      "description": "Step into the new year together in worship, thanksgiving, and prayer."
+    },
+    {
+      "slug": "community-picnic",
+      "day": "10",
+      "month": "JAN",
+      "year": "2027",
+      "title": "Summer Community Picnic",
+      "location": "Hamilton Lake Domain",
+      "time": "12:30 PM – 3:30 PM",
+      "description": "Bring a blanket and lunch to share with church family and friends by the lake."
+    },
+    {
+      "slug": "youth-kickoff",
+      "day": "15",
+      "month": "JAN",
+      "year": "2027",
+      "title": "Youth Kickoff Night",
+      "location": "Youth Hall, Hamilton",
+      "time": "7:00 PM – 9:00 PM",
+      "description": "Games, live music, pizza, and a great start to the year for high school students."
+    }
+  ],
+  "routes": [
+    {
+      "path": "/",
+      "title": "Home",
+      "description": "Hamilton Pentecostal Church (HPC NZ) — Worship, community, and faith in Hamilton, New Zealand."
+    },
+    {
+      "path": "/kids",
+      "title": "Kids Ministry",
+      "description": "A safe, joyful place where children discover God’s love."
+    },
+    {
+      "path": "/youth",
+      "title": "Youth Ministry",
+      "description": "Helping young people grow in faith, friendship, and purpose."
+    },
+    {
+      "path": "/seniors",
+      "title": "Seniors Ministry",
+      "description": "Honouring, connecting, and caring for our older generation."
+    },
+    {
+      "path": "/bible-study",
+      "title": "Bible Study",
+      "description": "Growing deeper in God’s Word together."
+    },
+    {
+      "path": "/sermons",
+      "title": "Sermons",
+      "description": "Watch sermons and filter by topic or Bible portion."
+    }
+  ],
+  "ministries": {
+    "kids": {
+      "slug": "kids",
+      "title": "Kids Ministry",
+      "tagline": "A safe, joyful place where children discover God’s love.",
+      "schedule": "Sundays at 10:30 AM (during the main service)",
+      "location": "Kids Hall, 47 Lewis Street, Glenview",
+      "description": "Through Bible stories, worship, crafts, and games, our Kids Ministry helps children build a strong foundation of faith in a warm and caring environment.",
+      "highlights": [
+        "Age-appropriate Bible lessons and memory verses",
+        "Safe check-in and trained volunteer team",
+        "Fun games, worship songs, and creative crafts"
+      ],
+      "image": "https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    "youth": {
+      "slug": "youth",
+      "title": "Youth Ministry",
+      "tagline": "Helping young people grow in faith, friendship, and purpose.",
+      "schedule": "Fridays at 7:00 PM – 9:00 PM",
+      "location": "Youth Hall, 47 Lewis Street, Glenview",
+      "description": "A welcoming space for teens and young adults to connect, worship, ask real questions about life and faith, and support one another.",
+      "highlights": [
+        "Dynamic worship and relevant Bible teaching",
+        "Small group discussions and mentoring",
+        "Games, outings, and community service projects"
+      ],
+      "image": "https://images.pexels.com/photos/764681/pexels-photo-764681.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    "seniors": {
+      "slug": "seniors",
+      "title": "Seniors Ministry",
+      "tagline": "Honouring, connecting, and caring for our older generation.",
+      "schedule": "Monthly Fellowship & Weekly Home Visits",
+      "location": "Main Hall & Home Visits across Hamilton",
+      "description": "Our Seniors Ministry brings older members together for encouragement and fellowship, and ensures that those who are elderly, homebound, or unwell are never forgotten.",
+      "highlights": [
+        "Regular old and sick visits to homes, rest homes, and hospitals",
+        "Prayer support and communion on request",
+        "Monthly tea, hymns, and Bible encouragement"
+      ],
+      "image": "https://images.pexels.com/photos/7551617/pexels-photo-7551617.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    "bibleStudy": {
+      "slug": "bible-study",
+      "title": "Bible Study",
+      "tagline": "Growing deeper in God’s Word together.",
+      "schedule": "Wednesdays at 7:00 PM",
+      "location": "Fellowship Room, 47 Lewis Street, Glenview",
+      "description": "We gather each week to read Scripture carefully, ask questions, share insights, and apply God’s Word to everyday life.",
+      "highlights": [
+        "Chapter-by-chapter study through books of the Bible",
+        "Open discussion for both new believers and longtime readers",
+        "Dedicated prayer time for families and our city"
+      ],
+      "image": "https://images.pexels.com/photos/1112048/pexels-photo-1112048.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    }
+  },
+  "sermons": [
+    {
+      "id": "sermon-1",
+      "title": "Walking in Faith When the Road Is Unclear",
+      "speaker": "Pastor",
+      "date": "2026-12-20",
+      "topic": "Faith",
+      "biblePortion": "Hebrews 11",
+      "youtubeId": "dQw4w9WgXcQ",
+      "summary": "Trusting God’s promises one step at a time."
+    },
+    {
+      "id": "sermon-2",
+      "title": "The Peace of Christ in Every Season",
+      "speaker": "Pastor",
+      "date": "2026-12-13",
+      "topic": "Peace & Hope",
+      "biblePortion": "John 14",
+      "youtubeId": "dQw4w9WgXcQ",
+      "summary": "Receiving the lasting peace Jesus offers beyond circumstances."
+    },
+    {
+      "id": "sermon-3",
+      "title": "Built on the Rock: Foundations for Family",
+      "speaker": "Pastor",
+      "date": "2026-12-06",
+      "topic": "Family",
+      "biblePortion": "Matthew 7",
+      "youtubeId": "dQw4w9WgXcQ",
+      "summary": "Practical wisdom from the Sermon on the Mount for homes today."
+    },
+    {
+      "id": "sermon-4",
+      "title": "The Power of Persistent Prayer",
+      "speaker": "Pastor",
+      "date": "2026-11-29",
+      "topic": "Prayer",
+      "biblePortion": "Luke 18",
+      "youtubeId": "dQw4w9WgXcQ",
+      "summary": "Why Jesus encourages us to keep praying and never lose heart."
+    },
+    {
+      "id": "sermon-5",
+      "title": "Grace That Restores",
+      "speaker": "Pastor",
+      "date": "2026-11-22",
+      "topic": "Grace",
+      "biblePortion": "Psalms 23",
+      "youtubeId": "dQw4w9WgXcQ",
+      "summary": "Finding renewal and restoration in the care of the Good Shepherd."
+    }
+  ],
+  "heroImage": "https://images.pexels.com/photos/2014775/pexels-photo-2014775.jpeg?auto=compress&cs=tinysrgb&w=1600"
+}

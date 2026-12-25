@@ -1,0 +1,61 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const site = JSON.parse(
+  fs.readFileSync(path.resolve("src/data/site.json"), "utf8"),
+);
+const today = new Date().toISOString().split("T")[0];
+const domain = site.domain.replace(/\/$/, "");
+const pub = path.resolve("public");
+fs.mkdirSync(pub, { recursive: true });
+
+fs.writeFileSync(
+  path.join(pub, "sitemap.xml"),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${(
+    site.routes || [{ path: "/" }]
+  )
+    .map(
+      (r) =>
+        `  <url>\n    <loc>${domain}${r.path}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`,
+    )
+    .join("\n")}\n</urlset>\n`,
+);
+fs.writeFileSync(
+  path.join(pub, "robots.txt"),
+  `User-agent: *\nAllow: /\n\nSitemap: ${domain}/sitemap.xml\n# LLM guide: ${domain}/llms.txt\n`,
+);
+fs.writeFileSync(
+  path.join(pub, "humans.txt"),
+  `/* TEAM */\nSite: ${site.siteName} (${site.shortName})\nLocation: ${site.location?.city}, ${site.location?.country}\nLast update: ${today}\n`,
+);
+fs.writeFileSync(
+  path.join(pub, "llms.txt"),
+  `# ${site.siteName} (${site.shortName})\n\n> ${site.description}\n\nUpdated: ${today}\n`,
+);
+fs.writeFileSync(
+  path.join(pub, "llms-full.jsonl"),
+  JSON.stringify({
+    type: "organization",
+    name: site.siteName,
+    shortName: site.shortName,
+    url: domain,
+    description: site.description,
+    updated: today,
+  }) + "\n",
+);
+fs.writeFileSync(
+  path.join(pub, "schema.jsonld"),
+  JSON.stringify(
+    {
+      "@context": "https://schema.org",
+      "@type": "Church",
+      name: site.siteName,
+      alternateName: site.shortName,
+      url: domain,
+      description: site.description,
+    },
+    null,
+    2,
+  ) + "\n",
+);
+console.log(`Generated SEO & AI-SEO files (${today})`);
