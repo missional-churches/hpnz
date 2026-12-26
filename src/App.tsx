@@ -1,4 +1,11 @@
-import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import { useEffect } from "react";
+import {
+  BrowserRouter,
+  Navigate,
+  Route,
+  Routes,
+  useLocation,
+} from "react-router-dom";
 import { HomePage } from "./pages/HomePage";
 import { EventPage } from "./pages/EventPage";
 import { MinistriesPage } from "./pages/MinistriesPage";
@@ -16,10 +23,24 @@ function RouteMeta() {
   return null;
 }
 
+// Scrolls to the top of the page whenever the user navigates to a new route
+function ScrollToTop() {
+  const { pathname, hash } = useLocation();
+
+  useEffect(() => {
+    if (!hash) {
+      window.scrollTo(0, 0);
+    }
+  }, [pathname, hash]);
+
+  return null;
+}
+
 export default function App() {
   return (
     <BrowserRouter>
       <RouteMeta />
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/events/:slug" element={<EventPage />} />
