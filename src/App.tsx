@@ -3,6 +3,7 @@ import { HomePage } from "./pages/HomePage";
 import { EventPage } from "./pages/EventPage";
 import { MinistryPage } from "./pages/MinistryPage";
 import { SermonsPage } from "./pages/SermonsPage";
+import { LeadershipPage } from "./pages/LeadershipPage";
 import { NotFoundPage } from "./pages/NotFoundPage";
 
 export default function App() {
@@ -22,6 +23,7 @@ export default function App() {
           element={<MinistryPage ministryKey="bibleStudy" />}
         />
         <Route path="/sermons" element={<SermonsPage />} />
+        <Route path="/team" element={<LeadershipPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
     </BrowserRouter>

@@ -9,6 +9,7 @@ const NAV_LINKS = [
   { to: "/seniors", label: "Seniors" },
   { to: "/bible-study", label: "Bible Study" },
   { to: "/sermons", label: "Sermons" },
+  { to: "/team", label: "Team" },
 ];
 
 export function Navbar() {

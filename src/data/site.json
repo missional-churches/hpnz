@@ -97,8 +97,35 @@
       "path": "/sermons",
       "title": "Sermons",
       "description": "Watch sermons and filter by topic or Bible portion."
+    },
+    {
+      "path": "/team",
+      "title": "Team & Leadership",
+      "description": "Meet our Senior Pastor, Church Elders, and Incorporated Society Executives at Hamilton Pentecostal Church."
     }
   ],
+  "leadership": {
+    "title": "Leadership & Team",
+    "subtitle": "Servant leaders dedicated to loving God, teaching His Word, and caring for our church family.",
+    "pastor": {
+      "name": "Pastor Jose Abraham",
+      "role": "Senior Pastor",
+      "bio": "Pastor Jose Abraham, our Senior Pastor, leads Hamilton Pentecostal Church with a deep love for God and people. Guided by the Holy Spirit and grounded in the Word of God, he is passionate about teaching biblical truth and seeing lives transformed through Jesus Christ."
+    },
+    "elders": [
+      {
+        "name": "Br. Saju Mathai and Family",
+        "role": "Church Elder"
+      }
+    ],
+    "executives": [
+      { "role": "Chairman", "name": "" },
+      { "role": "Secretary", "name": "" },
+      { "role": "Treasurer", "name": "" },
+      { "role": "PRO", "name": "" },
+      { "role": "Joint Secretary", "name": "" }
+    ]
+  },
   "ministries": {
     "kids": {
       "slug": "kids",
