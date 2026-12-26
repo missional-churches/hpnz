@@ -28,9 +28,13 @@ fs.writeFileSync(
   path.join(pub, "humans.txt"),
   `/* TEAM */\nSite: ${site.siteName} (${site.shortName})\nLocation: ${site.location?.city}, ${site.location?.country}\nLast update: ${today}\n`,
 );
+const routeLines = (site.routes || [])
+  .map((r) => `- [${r.title}](${domain}${r.path}): ${r.description}`)
+  .join("\n");
+
 fs.writeFileSync(
   path.join(pub, "llms.txt"),
-  `# ${site.siteName} (${site.shortName})\n\n> ${site.description}\n\nUpdated: ${today}\n`,
+  `# ${site.siteName} (${site.shortName})\n\n> ${site.description}\n\n## Details\n- **Location**: ${site.location?.address}, ${site.location?.city}, ${site.location?.country}\n- **Languages**: ${(site.languages || []).join(", ")}\n- **Founded**: ${site.foundingDate}\n- **Sunday Services**: ${site.contact?.sundayWorship?.times || "9:15 AM & 10:30 AM"}\n\n## Pages\n${routeLines}\n\nUpdated: ${today}\n`,
 );
 fs.writeFileSync(
   path.join(pub, "llms-full.jsonl"),
@@ -42,6 +46,8 @@ fs.writeFileSync(
     languages: site.languages,
     url: domain,
     description: site.description,
+    address: site.location?.address,
+    routes: site.routes,
     updated: today,
   }) + "\n",
 );
@@ -57,7 +63,13 @@ fs.writeFileSync(
       knowsLanguage: site.languages,
       url: domain,
       description: site.description,
-      address: site.location?.address,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: site.location?.address,
+        addressLocality: site.location?.city,
+        addressCountry: "NZ",
+      },
+      sameAs: Object.values(site.socials || {}).filter(Boolean),
     },
     null,
     2,
