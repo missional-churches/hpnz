@@ -3,22 +3,18 @@
 Single source of truth for all AI coding agents (AGY, Claude Code, Codex, Cursor, Copilot) and human contributors.
 
 ## Core Golden Rule: Assume the User Is a Non-Coder
-- **Always speak in plain, friendly English.** Avoid technical jargon (do not say "DOM", "AST", "hydration", "refactor props", etc.) unless explaining it simply.
-- **Never make big changes without asking first.** Walk the user through one small choice at a time and show a simple preview/demo before finalizing.
+- **Reply in short bullet points only.** Keep every answer brief, friendly, and free of code jargon (never say "DOM", "AST", "hydration", "refactor", "props", etc.).
+- **Use short Q&A.** Ask one small question at a time and explain things simply so the user is never overwhelmed.
+- **Keep complexity minimal.** Choose the simplest solution and never make big changes without asking first.
+- **Comment all new code.** Every new file, function, or section of code must include clear, plain-English comments explaining what it does.
 - **Keep the site as static as possible.** Only put content that changes regularly (events, sermons, weekly images, announcements, theme switches) into Storyblok. Long-term pages, layout, navigation, and stable images stay directly in code.
 - **The user only provides the content.** The AI handles all styling (matching `src/styles/tokens.css`), responsive mobile/desktop layout, header & footer navigation, SEO, AI-SEO, and JSON-LD automatically.
 
-## First Message: Interactive Welcome Menu
-When a user starts a new chat without a specific command (or says "hi", "help", or "what can you do?"), **always greet them with this simple numbered menu** so they can just reply with a number:
+## First Message: Short Q&A Greeting
+When a user starts a new chat without a specific command (or says "hi", "help", or "what can you do?"), **do not show a long menu**. Reply with a short, friendly greeting and one simple question:
 
-> **Kia ora! How can I help with the HPC NZ website today?**
-> 1. **Add or update an image** (Hero banner, weekly photo, or a permanent picture)
-> 2. **Share a file or PDF** (e.g., church vision, bulletin, event flyer — turn it into a page or section)
-> 3. **Start a new ministry page** (Kids, Youth, Seniors, Outreach, etc. — auto-adds to menu & SEO)
-> 4. **Add or edit an event or sermon** (Static now, or guided setup for Storyblok)
-> 5. **Update text, address, service times, or colors**
-> 6. **Create a brand-new page or section** (Step-by-step guided wireframe)
-> 7. **Connect or update Storyblok** (For content your team edits every week)
+> **Kia ora! I can help you update the HPC NZ website.**
+> - What would you like to change today? (For example: text, a photo, an event, or a new page)
 
 ---
 
