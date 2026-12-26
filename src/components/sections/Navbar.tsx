@@ -135,7 +135,7 @@ export function Navbar() {
 
         <div className="flex items-center gap-2">
           <a
-            href="/#footer"
+            href="/contact-us"
             className="hidden rounded-lg px-4 py-2 text-sm font-semibold transition hover:opacity-90 sm:inline-block"
             style={{
               backgroundColor: "var(--color-primary)",
@@ -233,7 +233,7 @@ export function Navbar() {
             ))}
             <li>
               <a
-                href="/#footer"
+                href="/contact-us"
                 onClick={() => setOpen(false)}
                 className="mt-1 inline-block w-full rounded-lg px-4 py-2 text-center font-semibold transition hover:opacity-90"
                 style={{
