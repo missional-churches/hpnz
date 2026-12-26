@@ -9,12 +9,12 @@
   },
   "liveStream": {
     "heading": "Live Stream Service",
-    "subtitle": "Join us live every Sunday at 10:00 AM NZST.",
-    "youtubeId": "dQw4w9WgXcQ",
+    "subtitle": "Join us live every Sunday at 10:30 AM NZST.",
+    "youtubeId": "1aKIurxWxnM",
     "channelUrl": "https://www.youtube.com/@hpcNzDomain9482"
   },
   "location": {
-    "address": "47 Lewis Street, Glenview, Hamilton 3206",
+    "address": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton 3206",
     "city": "Hamilton",
     "region": "Waikato",
     "country": "New Zealand"
@@ -23,7 +23,7 @@
     "whatsapp": "https://wa.me/64210000000",
     "instagram": "https://www.instagram.com/hpcNzDomain9482",
     "youtube": "https://www.youtube.com/@hpcNzDomain9482",
-    "facebook": "https://www.facebook.com/hpcNzDomain9482"
+    "facebook": "https://m.facebook.com/100089662392826/"
   },
   "events": [
     {
@@ -32,8 +32,8 @@
       "month": "DEC",
       "year": "2026",
       "title": "Sunday Worship Service",
-      "location": "Main Auditorium, Hamilton",
-      "time": "10:00 AM – 11:45 AM",
+      "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
+      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
       "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program available."
     },
     {
@@ -305,7 +305,7 @@
       "date": "2026-12-20",
       "topic": "Faith",
       "biblePortion": "Hebrews 11",
-      "youtubeId": "dQw4w9WgXcQ",
+      "youtubeId": "1aKIurxWxnM",
       "summary": "Trusting God’s promises one step at a time."
     },
     {
@@ -315,7 +315,7 @@
       "date": "2026-12-13",
       "topic": "Peace & Hope",
       "biblePortion": "John 14",
-      "youtubeId": "dQw4w9WgXcQ",
+      "youtubeId": "1aKIurxWxnM",
       "summary": "Receiving the lasting peace Jesus offers beyond circumstances."
     },
     {
@@ -325,7 +325,7 @@
       "date": "2026-12-06",
       "topic": "Family",
       "biblePortion": "Matthew 7",
-      "youtubeId": "dQw4w9WgXcQ",
+      "youtubeId": "1aKIurxWxnM",
       "summary": "Practical wisdom from the Sermon on the Mount for homes today."
     },
     {
@@ -335,7 +335,7 @@
       "date": "2026-11-29",
       "topic": "Prayer",
       "biblePortion": "Luke 18",
-      "youtubeId": "dQw4w9WgXcQ",
+      "youtubeId": "1aKIurxWxnM",
       "summary": "Why Jesus encourages us to keep praying and never lose heart."
     },
     {
@@ -345,7 +345,7 @@
       "date": "2026-11-22",
       "topic": "Grace",
       "biblePortion": "Psalms 23",
-      "youtubeId": "dQw4w9WgXcQ",
+      "youtubeId": "1aKIurxWxnM",
       "summary": "Finding renewal and restoration in the care of the Good Shepherd."
     }
   ],

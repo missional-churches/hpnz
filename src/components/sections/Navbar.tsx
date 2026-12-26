@@ -64,10 +64,15 @@ export function Navbar() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
         <Link
           to="/"
-          className="text-lg font-bold tracking-tight"
+          className="flex items-center gap-2.5 text-lg font-bold tracking-tight"
           style={{ color: "var(--color-primary)" }}
         >
-          {site.shortName}
+          <img
+            src="/assets/images/hpc-logo.svg"
+            alt={`${site.siteName} logo`}
+            className="h-9 w-auto rounded bg-white/95 p-0.5 shadow-sm"
+          />
+          <span>{site.shortName}</span>
         </Link>
 
         {/* Desktop navigation */}
