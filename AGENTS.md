@@ -75,5 +75,7 @@ The user only needs to provide the **name, short description, schedule, location
 
 ## Quality & Git Gates
 - Follow Conventional Commits (`feat:`, `fix:`, `style:`, `refactor:`, `test:`, `docs:`, `chore:`). Keep commit body lines under 100 characters for `commitlint`.
-- Run `npm test` and `npm run build` before finishing any change.
+- **Front-end JS tests in CI/CD:** Every new page, section, or interactive feature must include front-end tests (Vitest + React Testing Library) that run automatically in GitHub Actions on every push and pull request (`npm test`).
+- **Lint & code checks in CI/CD:** Run `npm run lint` alongside tests so code issues are caught before merging.
+- **Node build test & Netlify preview:** Run `npm run build` in CI/CD (verifying Storyblok fallback, theme generation, SEO generation, TypeScript compilation, and the Vite production bundle). Every pull request must also pass a **Netlify Deploy Preview** build (using `netlify.toml`, publishing `dist/`) and be checked via the preview link before merging into `main`.
 - Explain clearly to the user in plain English what changed and whether it is ready to deploy.
