@@ -4,7 +4,7 @@
   "foundingDate": "2016",
   "languages": ["Malayalam"],
   "domain": "https://hpcNzDomain9482.example.com",
-  "description": "Hamilton Pentecostal Church (HPC NZ) — One of the oldest Malayalam-speaking Pentecostal churches in Hamilton, New Zealand (established 2016). Worship, community, and faith.",
+  "description": "Hamilton Pentecostal Church (HPC NZ) — A Malayalam-speaking Pentecostal church in Hamilton, New Zealand. Worship, community, and faith.",
   "vision": {
     "heading": "Our Vision",
     "text": "To proclaim the Living God, worship Him in Spirit and truth, and raise committed followers of Jesus Christ who live in the freedom of God’s truth.",
@@ -282,6 +282,10 @@
         "text": "I can do all things through Christ who strengthens me.",
         "reference": "Philippians 4:13"
       },
+      "verse": {
+        "text": "Train up a child in the way he should go; even when he is old he will not depart from it.",
+        "reference": "Proverbs 22:6 ESV"
+      },
       "weeklyLessonsByAge": [
         {
           "ageGroup": "Ages 3–5 (Preschool)",
@@ -313,6 +317,10 @@
         "Developing leadership",
         "Living a Christ-centred life"
       ],
+      "verse": {
+        "text": "Let no one despise you for your youth, but set the believers an example in speech, in conduct, in love, in faith, in purity.",
+        "reference": "1 Timothy 4:12 ESV"
+      },
       "image": "https://images.pexels.com/photos/764681/pexels-photo-764681.jpeg?auto=compress&cs=tinysrgb&w=1400"
     },
     "womens": {
@@ -327,6 +335,10 @@
         "Mutual support and fellowship",
         "A caring and uplifting environment"
       ],
+      "verse": {
+        "text": "Strength and dignity are her clothing, and she laughs at the time to come.",
+        "reference": "Proverbs 31:25 ESV"
+      },
       "image": ""
     },
     "mens": {
@@ -341,6 +353,10 @@
         "Study of God’s Word",
         "Leading with integrity"
       ],
+      "verse": {
+        "text": "The righteous man walks in his integrity; blessed are his children after him.",
+        "reference": "Proverbs 20:7 ESV"
+      },
       "image": ""
     },
     "outreach": {
@@ -355,6 +371,10 @@
         "Prayer for our community",
         "Acts of compassion and serving those in need"
       ],
+      "verse": {
+        "text": "...in your hearts honor Christ the Lord as holy, always being prepared to make a defense to anyone who asks you for a reason for the hope that is in you; yet do it with gentleness and respect.",
+        "reference": "1 Peter 3:15 ESV"
+      },
       "image": ""
     },
     "seniors": {
@@ -369,6 +389,10 @@
         "Prayer support and communion on request",
         "Monthly tea, hymns, and Bible encouragement"
       ],
+      "verse": {
+        "text": "Even to your old age I am HE, and to gray hairs I will carry you. I have made, and I will bear; I will carry and will save you.",
+        "reference": "Isaiah 46:4 ESV"
+      },
       "image": "https://images.pexels.com/photos/7551617/pexels-photo-7551617.jpeg?auto=compress&cs=tinysrgb&w=1400"
     },
     "bibleStudy": {
@@ -383,6 +407,10 @@
         "Open discussion for both new believers and longtime readers",
         "Dedicated prayer time for families and our city"
       ],
+      "verse": {
+        "text": "Your word is a lamp to my feet and a light to my path.",
+        "reference": "Psalm 119:105 ESV"
+      },
       "image": "https://images.pexels.com/photos/1112048/pexels-photo-1112048.jpeg?auto=compress&cs=tinysrgb&w=1400"
     }
   },

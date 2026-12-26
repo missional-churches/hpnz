@@ -143,6 +143,24 @@ export function MinistriesPage() {
                     >
                       {ministry.description}
                     </p>
+                    {/* Show the ministry's Bible verse when available */}
+                    {"verse" in ministry && ministry.verse && (
+                      <blockquote
+                        className="mt-4 border-l-2 pl-3 text-xs italic leading-relaxed"
+                        style={{
+                          borderColor: "var(--color-primary)",
+                          color: "var(--color-text-muted)",
+                        }}
+                      >
+                        <p>&ldquo;{ministry.verse.text}&rdquo;</p>
+                        <footer
+                          className="mt-1 font-semibold not-italic"
+                          style={{ color: "var(--color-text)" }}
+                        >
+                          — {ministry.verse.reference}
+                        </footer>
+                      </blockquote>
+                    )}
                     <span
                       className="mt-5 inline-flex items-center gap-2 text-sm font-semibold"
                       style={{ color: "var(--color-primary)" }}

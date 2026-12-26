@@ -65,9 +65,7 @@ export function NewHerePage() {
               style={{ color: "var(--color-text-muted)" }}
             >
               Our Sunday service features heartfelt Malayalam worship, prayer,
-              and Spirit-led teaching from God&apos;s Word. Established in 2016,
-              we are one of the oldest Malayalam-speaking Pentecostal churches
-              in Hamilton.
+              and Spirit-led teaching from God&apos;s Word.
             </p>
           </div>
 
