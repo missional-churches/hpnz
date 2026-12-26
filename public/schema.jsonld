@@ -3,6 +3,11 @@
   "@type": "Church",
   "name": "Hamilton Pentecostal Church",
   "alternateName": "HPC NZ",
+  "foundingDate": "2016",
+  "knowsLanguage": [
+    "Malayalam"
+  ],
   "url": "https://hpcNzDomain9482.example.com",
-  "description": "Hamilton Pentecostal Church (HPC NZ) — Worship, community, and faith in Hamilton, New Zealand."
+  "description": "Hamilton Pentecostal Church (HPC NZ) — One of the oldest Malayalam-speaking Pentecostal churches in Hamilton, New Zealand (established 2016). Worship, community, and faith.",
+  "address": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton 3206"
 }

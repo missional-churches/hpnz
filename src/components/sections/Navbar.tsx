@@ -19,8 +19,10 @@ const MINISTRY_LINKS = [
 ];
 
 const NAV_LINKS = [
+  { to: "/new-here", label: "New Here" },
   { to: "/sermons", label: "Sermons" },
   { to: "/about-us", label: "About Us" },
+  { to: "/contact-us", label: "Contact Us" },
 ];
 
 export function Navbar() {
@@ -70,7 +72,7 @@ export function Navbar() {
           <img
             src="/assets/images/hpc-logo.svg"
             alt={`${site.siteName} logo`}
-            className="h-9 w-auto rounded bg-white/95 p-0.5 shadow-sm"
+            className="h-9 w-auto"
           />
           <span>{site.shortName}</span>
         </Link>
@@ -133,7 +135,7 @@ export function Navbar() {
 
         <div className="flex items-center gap-2">
           <a
-            href="/#footer"
+            href="/contact-us"
             className="hidden rounded-lg px-4 py-2 text-sm font-semibold transition hover:opacity-90 sm:inline-block"
             style={{
               backgroundColor: "var(--color-primary)",
@@ -231,7 +233,7 @@ export function Navbar() {
             ))}
             <li>
               <a
-                href="/#footer"
+                href="/contact-us"
                 onClick={() => setOpen(false)}
                 className="mt-1 inline-block w-full rounded-lg px-4 py-2 text-center font-semibold transition hover:opacity-90"
                 style={{

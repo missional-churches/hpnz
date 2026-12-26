@@ -63,8 +63,13 @@ export function Footer() {
               </a>
             </li>
             <li>
-              <a href="/#footer" className="hover:underline">
-                Contact
+              <a href="/new-here" className="hover:underline">
+                New Here
+              </a>
+            </li>
+            <li>
+              <a href="/contact-us" className="hover:underline">
+                Contact Us
               </a>
             </li>
           </ul>

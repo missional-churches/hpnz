@@ -149,6 +149,79 @@ export function MinistryPage({ ministryKey }: { ministryKey: MinistryKey }) {
               ))}
             </ul>
 
+            {/* Kids Ministry: Memory Verse of the Week & Lessons by Age Group */}
+            {"weeklyMemoryVerse" in ministry && ministry.weeklyMemoryVerse && (
+              <div
+                className="mt-8 rounded-xl border p-5"
+                style={{
+                  backgroundColor: "var(--color-bg)",
+                  borderColor: "var(--color-border)",
+                }}
+              >
+                <p
+                  className="text-xs font-semibold uppercase tracking-widest"
+                  style={{ color: "var(--color-primary)" }}
+                >
+                  Memory Verse of the Week
+                </p>
+                <p
+                  className="mt-2 text-base font-medium italic"
+                  style={{ color: "var(--color-text)" }}
+                >
+                  “{ministry.weeklyMemoryVerse.text}”
+                </p>
+                <p
+                  className="mt-1 text-xs font-semibold"
+                  style={{ color: "var(--color-text-muted)" }}
+                >
+                  — {ministry.weeklyMemoryVerse.reference}
+                </p>
+              </div>
+            )}
+
+            {"weeklyLessonsByAge" in ministry &&
+              Array.isArray(ministry.weeklyLessonsByAge) && (
+                <div className="mt-8">
+                  <h2
+                    className="text-lg font-bold"
+                    style={{ color: "var(--color-text)" }}
+                  >
+                    This Week&apos;s Lessons by Age Group
+                  </h2>
+                  <div className="mt-4 grid gap-4 sm:grid-cols-3">
+                    {ministry.weeklyLessonsByAge.map((lesson) => (
+                      <div
+                        key={lesson.ageGroup}
+                        className="rounded-xl border p-4"
+                        style={{
+                          backgroundColor: "var(--color-bg)",
+                          borderColor: "var(--color-border)",
+                        }}
+                      >
+                        <p
+                          className="text-xs font-semibold uppercase tracking-wide"
+                          style={{ color: "var(--color-primary)" }}
+                        >
+                          {lesson.ageGroup}
+                        </p>
+                        <p
+                          className="mt-1.5 text-sm font-bold"
+                          style={{ color: "var(--color-text)" }}
+                        >
+                          {lesson.title}
+                        </p>
+                        <p
+                          className="mt-1 text-xs leading-relaxed"
+                          style={{ color: "var(--color-text-muted)" }}
+                        >
+                          {lesson.summary}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
             <div className="mt-8">
               <a
                 href={site.socials.whatsapp}
