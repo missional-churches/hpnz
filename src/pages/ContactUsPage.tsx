@@ -96,9 +96,7 @@ export function ContactUsPage() {
                   style={{ color: "var(--color-primary)" }}
                   aria-hidden="true"
                 />
-                <a href={`mailto:${office.email}`} className="hover:underline">
-                  {office.email}
-                </a>
+                <span>{office.email}</span>
               </p>
               {office.registrationUrl && (
                 <p className="flex items-center gap-2.5">
