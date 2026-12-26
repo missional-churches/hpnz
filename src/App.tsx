@@ -1,10 +1,10 @@
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { HomePage } from "./pages/HomePage";
 import { EventPage } from "./pages/EventPage";
 import { MinistriesPage } from "./pages/MinistriesPage";
 import { MinistryPage } from "./pages/MinistryPage";
 import { SermonsPage } from "./pages/SermonsPage";
-import { LeadershipPage } from "./pages/LeadershipPage";
+import { AboutUsPage } from "./pages/AboutUsPage";
 import { NotFoundPage } from "./pages/NotFoundPage";
 
 export default function App() {
@@ -31,7 +31,8 @@ export default function App() {
           element={<MinistryPage ministryKey="bibleStudy" />}
         />
         <Route path="/sermons" element={<SermonsPage />} />
-        <Route path="/team" element={<LeadershipPage />} />
+        <Route path="/about-us" element={<AboutUsPage />} />
+        <Route path="/team" element={<Navigate to="/about-us" replace />} />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
     </BrowserRouter>

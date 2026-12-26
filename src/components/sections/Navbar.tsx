@@ -15,7 +15,7 @@ const MINISTRY_LINKS = [
 
 const NAV_LINKS = [
   { to: "/sermons", label: "Sermons" },
-  { to: "/team", label: "Team" },
+  { to: "/about-us", label: "About Us" },
 ];
 
 export function Navbar() {

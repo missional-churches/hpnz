@@ -114,32 +114,88 @@
       "description": "Watch sermons and filter by topic or Bible portion."
     },
     {
-      "path": "/team",
-      "title": "Team & Leadership",
-      "description": "Meet our Senior Pastor, Church Elders, and Incorporated Society Executives at Hamilton Pentecostal Church."
+      "path": "/about-us",
+      "title": "About Us",
+      "description": "Discover our story, mission, vision, Senior Pastor, and leadership team at Hamilton Pentecostal Church (HPC NZ)."
     }
   ],
-  "leadership": {
-    "title": "Leadership & Team",
-    "subtitle": "Servant leaders dedicated to loving God, teaching His Word, and caring for our church family.",
-    "pastor": {
-      "name": "Pastor Jose Abraham",
-      "role": "Senior Pastor",
-      "bio": "Pastor Jose Abraham, our Senior Pastor, leads Hamilton Pentecostal Church with a deep love for God and people. Guided by the Holy Spirit and grounded in the Word of God, he is passionate about teaching biblical truth and seeing lives transformed through Jesus Christ."
-    },
-    "elders": [
-      {
-        "name": "Br. Saju Mathai and Family",
-        "role": "Church Elder"
+  "about": {
+    "title": "About Us",
+    "subtitle": "A Spirit-filled, Bible-believing church family in Hamilton — walking together in faith, love, and the freedom of God’s truth.",
+    "story": {
+      "heading": "Our Story",
+      "paragraphs": [
+        "Hamilton Pentecostal Church is a welcoming, Christ-centred family devoted to glorifying God and proclaiming Jesus Christ as the Living God. Here, faith is lived in community, prayers are lifted with expectation, and every heart is welcomed home.",
+        "Our journey began in 2016 when the Lord led us to gather as Pebblemount Christian Assembly, operating under Pebblemount Christian Ministries Incorporated. From those humble beginnings, God has faithfully guided our steps — shaping us into a united family grounded in prayer, heartfelt worship, and the enduring Word of God.",
+        "In 2025, stepping forward under God’s direction and vision for a new season, we were renamed Hamilton Pentecostal Church (HPC). This name reflects our calling to be a Pentecostal church led by the Holy Spirit — committed to worshipping God in Spirit and in truth, and passionately sharing the Gospel of Jesus Christ across Hamilton and beyond."
+      ],
+      "scripture": {
+        "text": "They devoted themselves to the apostles’ teaching and to fellowship, to the breaking of bread and to prayer.",
+        "reference": "Acts 2:42"
       }
-    ],
-    "executives": [
-      { "role": "Chairman", "name": "" },
-      { "role": "Secretary", "name": "" },
-      { "role": "Treasurer", "name": "" },
-      { "role": "PRO", "name": "" },
-      { "role": "Joint Secretary", "name": "" }
-    ]
+    },
+    "mission": {
+      "heading": "Our Mission",
+      "intro": "At Hamilton Pentecostal Church, we are called to live out the unchanging love of Christ through every word, prayer, and act of service:",
+      "points": [
+        "To declare boldly that Jesus Christ is the Living God, alive and reigning forever.",
+        "To worship God in Spirit and in truth, led humbly by the Holy Spirit.",
+        "To follow Jesus Christ wholeheartedly and grow together as faithful disciples.",
+        "To share the Gospel of salvation with our city, our nation, and the nations beyond.",
+        "To teach God’s truth — a truth that brings lasting freedom, transformation, and hope.",
+        "To nurture a family of Spirit-filled believers who love deeply, serve joyfully, and witness courageously."
+      ],
+      "scripture": {
+        "text": "Jesus Christ is the same yesterday and today and forever.",
+        "reference": "Hebrews 13:8"
+      }
+    },
+    "vision": {
+      "heading": "Our Vision",
+      "statement": "To proclaim the Living God, worship Him in Spirit and truth, and raise committed followers of Jesus Christ who live in the freedom of God’s truth.",
+      "supportingText": "We envision a thriving, multigenerational church family where people of every age and background encounter the presence of the Holy Spirit, discover their God-given purpose, and carry the light of Christ into every home and neighbourhood.",
+      "scripture": {
+        "text": "God is Spirit, and those who worship Him must worship in spirit and truth.",
+        "reference": "John 4:24"
+      }
+    },
+    "leadership": {
+      "heading": "Leadership Team",
+      "intro": "Our church is blessed by servant-hearted leaders who prayerfully guide, care for, and build up the body of Christ with humility and integrity. Additional names will be added soon.",
+      "pastor": {
+        "heading": "Our Pastor",
+        "name": "Pastor Jose Abraham",
+        "role": "Senior Pastor",
+        "image": "/assets/images/pastor-jose-abraham.jpg",
+        "imageAlt": "Pastor Jose Abraham and his wife, Senior Pastor of Hamilton Pentecostal Church",
+        "bio": "Pastor Jose Abraham shepherds Hamilton Pentecostal Church with a deep love for God and a tender heart for people. Led by the Holy Spirit and anchored in the authority of Scripture, he is passionate about faithfully preaching biblical truth, cultivating fervent prayer, and watching lives and families be renewed by the grace of Jesus Christ."
+      },
+      "elders": [
+        {
+          "name": "Br. Saju Mathai and Family",
+          "role": "Church Elder"
+        },
+        {
+          "name": "",
+          "role": "Church Elder"
+        }
+      ],
+      "executives": [
+        { "role": "Chairman", "name": "" },
+        { "role": "Secretary", "name": "" },
+        { "role": "Treasurer", "name": "" },
+        { "role": "PRO", "name": "" },
+        { "role": "Joint Secretary", "name": "" }
+      ],
+      "otherLeaders": [
+        { "role": "Worship & Music Leader", "name": "" },
+        { "role": "Kids & Sunday School Leader", "name": "" },
+        { "role": "Youth Ministry Leader", "name": "" },
+        { "role": "Ladies Ministry Leader", "name": "" },
+        { "role": "Gents Ministry Leader", "name": "" },
+        { "role": "Outreach & Care Leader", "name": "" }
+      ]
+    }
   },
   "ministries": {
     "kids": {
