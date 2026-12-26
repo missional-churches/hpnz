@@ -2,7 +2,6 @@ import { useState, type FormEvent } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faBuildingColumns,
-  faCalendarDays,
   faClock,
   faEnvelope,
   faLocationDot,
@@ -14,9 +13,9 @@ import { Navbar } from "../components/sections/Navbar";
 import { Footer } from "../components/sections/Footer";
 import site from "../data/site.json";
 
-// Displays the Contact Us page with office/worship contacts, registration, contact form, meeting schedule, and map
+// Displays the Contact Us page with office/worship contacts, registration, contact form, and map
 export function ContactUsPage() {
-  const { office, sundayWorship, meetings } = site.contact;
+  const { office, sundayWorship } = site.contact;
   const [submitted, setSubmitted] = useState(false);
 
   function handleSubmit(e: FormEvent<HTMLFormElement>) {
@@ -369,59 +368,8 @@ export function ContactUsPage() {
           )}
         </section>
 
-        {/* Church Meetings Schedule & Map */}
-        <div className="mt-12 grid gap-8 lg:grid-cols-2">
-          <div
-            className="rounded-2xl border p-6 shadow-sm"
-            style={{
-              backgroundColor: "var(--color-surface)",
-              borderColor: "var(--color-border)",
-            }}
-          >
-            <div className="flex items-center gap-2">
-              <FontAwesomeIcon
-                icon={faCalendarDays}
-                className="h-5 w-5"
-                style={{ color: "var(--color-primary)" }}
-                aria-hidden="true"
-              />
-              <h2
-                className="text-xl font-bold"
-                style={{ color: "var(--color-text)" }}
-              >
-                Our Church Meetings
-              </h2>
-            </div>
-            <p
-              className="mt-2 text-sm"
-              style={{ color: "var(--color-text-muted)" }}
-            >
-              We warmly invite you to join us in fellowship, prayer, and the
-              Word of God through our regular church meetings.
-            </p>
-            <ul
-              className="mt-5 divide-y"
-              style={{ borderColor: "var(--color-border)" }}
-            >
-              {meetings.map((meeting) => (
-                <li
-                  key={meeting.name}
-                  className="flex items-center justify-between gap-4 py-3 text-sm"
-                >
-                  <span
-                    className="font-semibold"
-                    style={{ color: "var(--color-text)" }}
-                  >
-                    {meeting.name}
-                  </span>
-                  <span style={{ color: "var(--color-text-muted)" }}>
-                    {meeting.schedule}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
-
+        {/* Location Map */}
+        <div className="mt-12">
           <div
             className="overflow-hidden rounded-2xl border shadow-sm"
             style={{ borderColor: "var(--color-border)" }}
