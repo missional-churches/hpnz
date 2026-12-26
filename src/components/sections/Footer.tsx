@@ -7,6 +7,8 @@ import {
 } from "@fortawesome/free-brands-svg-icons";
 import site from "../../data/site.json";
 
+const CURRENT_YEAR = new Date().getFullYear();
+
 export function Footer() {
   return (
     <footer
@@ -152,7 +154,7 @@ export function Footer() {
         style={{ borderColor: "var(--color-border)" }}
       >
         <p className="text-xs">
-          © {new Date().getFullYear()} {site.siteName}. All rights reserved.
+          © {CURRENT_YEAR} {site.siteName}. All rights reserved.
         </p>
       </div>
     </footer>

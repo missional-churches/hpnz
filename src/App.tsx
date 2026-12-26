@@ -8,10 +8,18 @@ import { AboutUsPage } from "./pages/AboutUsPage";
 import { ContactUsPage } from "./pages/ContactUsPage";
 import { NewHerePage } from "./pages/NewHerePage";
 import { NotFoundPage } from "./pages/NotFoundPage";
+import { usePageMeta } from "./hooks/usePageMeta";
+
+// Keeps document title, meta description, and canonical URL in sync with the active route
+function RouteMeta() {
+  usePageMeta();
+  return null;
+}
 
 export default function App() {
   return (
     <BrowserRouter>
+      <RouteMeta />
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/events/:slug" element={<EventPage />} />
