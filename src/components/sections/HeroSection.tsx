@@ -31,8 +31,9 @@ export function HeroSection() {
       />
 
       <div className="relative z-10 mx-auto max-w-3xl">
+        {/* Use the dedicated hero SVG logo (separate from navigation and favicons) */}
         <img
-          src="/assets/images/hpc-logo.svg"
+          src="/assets/images/hpc-hero-logo.svg"
           alt={`${site.siteName} logo`}
           className="mx-auto mb-5 h-24 w-auto drop-shadow-md sm:h-28"
         />
