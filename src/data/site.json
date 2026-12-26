@@ -5,7 +5,11 @@
   "description": "Hamilton Pentecostal Church (HPC NZ) — Worship, community, and faith in Hamilton, New Zealand.",
   "vision": {
     "heading": "Our Vision",
-    "text": "To love God passionately, build authentic community across Hamilton, and share the hope of Jesus with every generation."
+    "text": "To proclaim the Living God, worship Him in Spirit and truth, and raise committed followers of Jesus Christ who live in the freedom of God’s truth.",
+    "scripture": {
+      "text": "God is Spirit, and those who worship Him must worship in spirit and truth.",
+      "reference": "John 4:24"
+    }
   },
   "liveStream": {
     "heading": "Live Stream Service",
@@ -17,7 +21,8 @@
     "address": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton 3206",
     "city": "Hamilton",
     "region": "Waikato",
-    "country": "New Zealand"
+    "country": "New Zealand",
+    "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&destination=Waikato+Chinese+Community+Centre,+47+Lewis+Street,+Glenview,+Hamilton+3206"
   },
   "socials": {
     "whatsapp": "https://wa.me/64210000000",
@@ -117,8 +122,41 @@
       "path": "/about-us",
       "title": "About Us",
       "description": "Discover our story, mission, vision, Senior Pastor, and leadership team at Hamilton Pentecostal Church (HPC NZ)."
+    },
+    {
+      "path": "/contact-us",
+      "title": "Contact Us",
+      "description": "Plan a visit, get directions, view service times, and contact Hamilton Pentecostal Church (HPC NZ)."
     }
   ],
+  "contact": {
+    "office": {
+      "title": "Office",
+      "name": "Hamilton Pentecostal Church Inc.",
+      "phone": "+64 211824283",
+      "email": "hamiltonpentecostalchurch@gmail.com"
+    },
+    "sundayWorship": {
+      "title": "Sunday Worship",
+      "name": "Hamilton Pentecostal Church",
+      "phone": "+64 226971001",
+      "email": "hamiltonpentecostalchurch@gmail.com",
+      "address": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton 3206",
+      "time": "9:00 AM – 1:00 PM"
+    },
+    "meetings": [
+      { "name": "Sunday School", "schedule": "Every Sunday at 9:15 AM" },
+      { "name": "Sunday Service", "schedule": "Every Sunday at 10:30 AM" },
+      { "name": "Cottage Meeting", "schedule": "Once every week" },
+      { "name": "Interceding Prayer", "schedule": "Once every week" },
+      { "name": "Youth Meeting", "schedule": "Once every month" },
+      {
+        "name": "Gents Meeting / Ladies Meeting",
+        "schedule": "Once every month"
+      },
+      { "name": "Fasting Prayer", "schedule": "Three days each month" }
+    ]
+  },
   "about": {
     "title": "About Us",
     "subtitle": "A Spirit-filled, Bible-believing church family in Hamilton — walking together in faith, love, and the freedom of God’s truth.",
