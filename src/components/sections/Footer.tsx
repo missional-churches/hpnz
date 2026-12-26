@@ -154,18 +154,6 @@ export function Footer() {
         <p className="text-xs">
           © {new Date().getFullYear()} {site.siteName}. All rights reserved.
         </p>
-        <a
-          href={site.socials.whatsapp}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="rounded-lg px-5 py-2.5 text-sm font-semibold transition hover:opacity-90"
-          style={{
-            backgroundColor: "var(--color-primary)",
-            color: "var(--color-on-primary)",
-          }}
-        >
-          Contact Us
-        </a>
       </div>
     </footer>
   );

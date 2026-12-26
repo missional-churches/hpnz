@@ -13,14 +13,39 @@ import { Navbar } from "../components/sections/Navbar";
 import { Footer } from "../components/sections/Footer";
 import site from "../data/site.json";
 
+// Google Form submission endpoint and field IDs for the Hamilton contact form
+const GOOGLE_FORM_ACTION_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLSe1C4SnkmJE60qAz7fCgNVepMIMall-FzkmBpNmqgIKImIHOg/formResponse";
+
 // Displays the Contact Us page with office/worship contacts, registration, contact form, and map
 export function ContactUsPage() {
   const { office, sundayWorship } = site.contact;
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
 
-  function handleSubmit(e: FormEvent<HTMLFormElement>) {
+  // Sends the form fields to Google Forms in the background, then shows the thank-you message
+  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+
+    const form = e.currentTarget;
+    const data = new FormData(form);
+    const googleFormData = new FormData();
+    googleFormData.append("entry.1000358581", String(data.get("name") ?? ""));
+    googleFormData.append("entry.1265018819", String(data.get("email") ?? ""));
+    googleFormData.append("entry.1953050882", String(data.get("phone") ?? ""));
+    googleFormData.append("entry.634842482", String(data.get("message") ?? ""));
+
+    try {
+      await fetch(GOOGLE_FORM_ACTION_URL, {
+        method: "POST",
+        mode: "no-cors",
+        body: googleFormData,
+      });
+    } finally {
+      setSubmitting(false);
+      setSubmitted(true);
+    }
   }
 
   return (
@@ -348,7 +373,8 @@ export function ContactUsPage() {
               <div className="sm:col-span-2">
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold shadow-sm transition hover:opacity-90"
+                  disabled={submitting}
+                  className="inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold shadow-sm transition hover:opacity-90 disabled:opacity-60"
                   style={{
                     backgroundColor: "var(--color-primary)",
                     color: "var(--color-on-primary)",
@@ -359,7 +385,7 @@ export function ContactUsPage() {
                     className="h-4 w-4"
                     aria-hidden="true"
                   />
-                  <span>Send Message</span>
+                  <span>{submitting ? "Sending..." : "Send Message"}</span>
                 </button>
               </div>
             </form>
