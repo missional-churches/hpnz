@@ -1,5 +1,11 @@
 import { Link } from "react-router-dom";
-import { ArrowLeft, Calendar, CheckCircle2, MapPin } from "lucide-react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faArrowLeft,
+  faCalendarDays,
+  faCircleCheck,
+  faLocationDot,
+} from "@fortawesome/free-solid-svg-icons";
 import { Navbar } from "../components/sections/Navbar";
 import { Footer } from "../components/sections/Footer";
 import site from "../data/site.json";
@@ -53,11 +59,16 @@ export function MinistryPage({ ministryKey }: { ministryKey: MinistryKey }) {
 
         <section className="relative z-10 mx-auto -mt-12 max-w-4xl px-4 pb-16">
           <Link
-            to="/"
+            to="/ministries"
             className="inline-flex items-center gap-2 text-sm font-medium hover:underline"
             style={{ color: "var(--color-primary)" }}
           >
-            <ArrowLeft className="h-4 w-4" /> Back to Home
+            <FontAwesomeIcon
+              icon={faArrowLeft}
+              className="h-3.5 w-3.5"
+              aria-hidden="true"
+            />
+            All Ministries
           </Link>
 
           <div
@@ -75,9 +86,11 @@ export function MinistryPage({ ministryKey }: { ministryKey: MinistryKey }) {
                 className="flex items-start gap-2.5 text-sm"
                 style={{ color: "var(--color-text-muted)" }}
               >
-                <Calendar
+                <FontAwesomeIcon
+                  icon={faCalendarDays}
                   className="mt-0.5 h-4 w-4 shrink-0"
                   style={{ color: "var(--color-primary)" }}
+                  aria-hidden="true"
                 />
                 <span>
                   <strong
@@ -93,9 +106,11 @@ export function MinistryPage({ ministryKey }: { ministryKey: MinistryKey }) {
                 className="flex items-start gap-2.5 text-sm"
                 style={{ color: "var(--color-text-muted)" }}
               >
-                <MapPin
+                <FontAwesomeIcon
+                  icon={faLocationDot}
                   className="mt-0.5 h-4 w-4 shrink-0"
                   style={{ color: "var(--color-primary)" }}
+                  aria-hidden="true"
                 />
                 <span>
                   <strong
@@ -123,9 +138,11 @@ export function MinistryPage({ ministryKey }: { ministryKey: MinistryKey }) {
                   className="flex items-start gap-2.5 text-sm sm:text-base"
                   style={{ color: "var(--color-text-muted)" }}
                 >
-                  <CheckCircle2
-                    className="mt-0.5 h-5 w-5 shrink-0"
+                  <FontAwesomeIcon
+                    icon={faCircleCheck}
+                    className="mt-1 h-4 w-4 shrink-0"
                     style={{ color: "var(--color-primary)" }}
+                    aria-hidden="true"
                   />
                   <span>{item}</span>
                 </li>

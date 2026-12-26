@@ -1,5 +1,11 @@
 import { useMemo, useState } from "react";
-import { BookOpen, Play, Search, Tag } from "lucide-react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faBookOpen,
+  faMagnifyingGlass,
+  faPlay,
+  faTag,
+} from "@fortawesome/free-solid-svg-icons";
 import { Navbar } from "../components/sections/Navbar";
 import { Footer } from "../components/sections/Footer";
 import site from "../data/site.json";
@@ -88,7 +94,11 @@ export function SermonsPage() {
             >
               Search
               <span className="relative flex items-center">
-                <Search className="pointer-events-none absolute left-3 h-4 w-4" />
+                <FontAwesomeIcon
+                  icon={faMagnifyingGlass}
+                  className="pointer-events-none absolute left-3 h-4 w-4"
+                  aria-hidden="true"
+                />
                 <input
                   type="search"
                   value={query}
@@ -218,7 +228,11 @@ export function SermonsPage() {
                             className="flex h-12 w-12 items-center justify-center rounded-full shadow"
                             style={{ backgroundColor: "var(--color-primary)" }}
                           >
-                            <Play className="ml-0.5 h-5 w-5 fill-current" />
+                            <FontAwesomeIcon
+                              icon={faPlay}
+                              className="ml-0.5 h-5 w-5"
+                              aria-hidden="true"
+                            />
                           </span>
                           <span className="text-xs opacity-90">
                             Click to play
@@ -254,7 +268,12 @@ export function SermonsPage() {
                             color: "var(--color-primary)",
                           }}
                         >
-                          <Tag className="h-3 w-3" /> {sermon.topic}
+                          <FontAwesomeIcon
+                            icon={faTag}
+                            className="h-3 w-3"
+                            aria-hidden="true"
+                          />{" "}
+                          {sermon.topic}
                         </span>
                         <span
                           className="inline-flex items-center gap-1 rounded-full px-2.5 py-1"
@@ -263,7 +282,12 @@ export function SermonsPage() {
                             color: "var(--color-text-muted)",
                           }}
                         >
-                          <BookOpen className="h-3 w-3" /> {sermon.biblePortion}
+                          <FontAwesomeIcon
+                            icon={faBookOpen}
+                            className="h-3 w-3"
+                            aria-hidden="true"
+                          />{" "}
+                          {sermon.biblePortion}
                         </span>
                       </div>
                     </div>

@@ -1,5 +1,10 @@
 import { Link, useParams } from "react-router-dom";
-import { ArrowLeft, Clock, MapPin } from "lucide-react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faArrowLeft,
+  faClock,
+  faLocationDot,
+} from "@fortawesome/free-solid-svg-icons";
 import { Navbar } from "../components/sections/Navbar";
 import { Footer } from "../components/sections/Footer";
 import site from "../data/site.json";
@@ -17,7 +22,12 @@ export function EventPage() {
           className="inline-flex items-center gap-2 text-sm font-medium hover:underline"
           style={{ color: "var(--color-primary)" }}
         >
-          <ArrowLeft className="h-4 w-4" /> Back to Events
+          <FontAwesomeIcon
+            icon={faArrowLeft}
+            className="h-3.5 w-3.5"
+            aria-hidden="true"
+          />
+          Back to Events
         </Link>
 
         {!event ? (
@@ -55,16 +65,20 @@ export function EventPage() {
               style={{ color: "var(--color-text-muted)" }}
             >
               <p className="flex items-center gap-2">
-                <MapPin
-                  className="h-4 w-4"
+                <FontAwesomeIcon
+                  icon={faLocationDot}
+                  className="h-4 w-4 shrink-0"
                   style={{ color: "var(--color-primary)" }}
+                  aria-hidden="true"
                 />{" "}
                 {event.location}
               </p>
               <p className="flex items-center gap-2">
-                <Clock
-                  className="h-4 w-4"
+                <FontAwesomeIcon
+                  icon={faClock}
+                  className="h-4 w-4 shrink-0"
                   style={{ color: "var(--color-primary)" }}
+                  aria-hidden="true"
                 />{" "}
                 {event.time}
               </p>

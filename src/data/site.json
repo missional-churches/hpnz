@@ -84,13 +84,13 @@
       "description": "Faith. Purpose. Next Generation. Building the next generation in faith, fellowship, and leadership."
     },
     {
-      "path": "/ladies",
-      "title": "Ladies Ministry – Ladies Meetings",
+      "path": "/womens",
+      "title": "Women's Ministry",
       "description": "Encouraging women to grow in faith and fellowship through prayer, God’s Word, and mutual support."
     },
     {
-      "path": "/gents",
-      "title": "Gents Ministry – Gents Meetings",
+      "path": "/mens",
+      "title": "Men's Ministry",
       "description": "Building strong, faith-filled men who lead with integrity through fellowship, prayer, and the study of God’s Word."
     },
     {
@@ -191,8 +191,8 @@
         { "role": "Worship & Music Leader", "name": "" },
         { "role": "Kids & Sunday School Leader", "name": "" },
         { "role": "Youth Ministry Leader", "name": "" },
-        { "role": "Ladies Ministry Leader", "name": "" },
-        { "role": "Gents Ministry Leader", "name": "" },
+        { "role": "Women's Ministry Leader", "name": "" },
+        { "role": "Men's Ministry Leader", "name": "" },
         { "role": "Outreach & Care Leader", "name": "" }
       ]
     }
@@ -226,9 +226,9 @@
       ],
       "image": "https://images.pexels.com/photos/764681/pexels-photo-764681.jpeg?auto=compress&cs=tinysrgb&w=1400"
     },
-    "ladies": {
-      "slug": "ladies",
-      "title": "Ladies Ministry – Ladies Meetings",
+    "womens": {
+      "slug": "womens",
+      "title": "Women's Ministry",
       "tagline": "Growing Together in Faith, Fellowship, and Service",
       "schedule": "Once every month",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton 3206",
@@ -240,9 +240,9 @@
       ],
       "image": ""
     },
-    "gents": {
-      "slug": "gents",
-      "title": "Gents Ministry – Gents Meetings",
+    "mens": {
+      "slug": "mens",
+      "title": "Men's Ministry",
       "tagline": "Growing Together in Faith, Fellowship, and Service",
       "schedule": "Once every month",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton 3206",

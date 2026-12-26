@@ -68,6 +68,7 @@ The user only needs to provide the **name, short description, schedule, location
 - **Stack:** Vite + React + TypeScript + Tailwind CSS v4 + shadcn/ui conventions.
 - **No pages in root:** All routes live in `src/pages/`. All public images live in `public/assets/images/`.
 - **Single-place theming:** Never hardcode colors. Use CSS variables from `src/styles/tokens.css` (generated via `npm run theme:generate <ocean|forest|slate|burgundy|amber|indigo|#hex>`, or controlled by the `theme` field in Storyblok / `src/data/site.json`).
+- **Icons (Font Awesome default):** Always use Font Awesome (`@fortawesome/react-fontawesome` with `@fortawesome/free-solid-svg-icons` and `@fortawesome/free-brands-svg-icons`) as the default icon library. Do not write manual inline `<svg>` icons or introduce other icon libraries (such as `lucide-react`) for standard UI or brand icons.
 - **One component per section:** Section components live in `src/components/sections/` and map 1-to-1 to `src/data/wireframe.json` (and future Storyblok bloks).
 - **Storyblok & Offline Safety:** `scripts/fetch-storyblok.mjs` runs at build time and falls back cleanly to `src/data/site.json`. Never expose `STORYBLOK_TOKEN` in client code.
 - **Automatic SEO & AI-SEO:** Always run `npm run seo:generate` after adding routes, ministries, or events so `sitemap.xml`, `robots.txt`, `humans.txt`, `llms.txt`, `llms-full.jsonl`, and `schema.jsonld` stay in sync.

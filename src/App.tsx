@@ -16,8 +16,10 @@ export default function App() {
         <Route path="/ministries" element={<MinistriesPage />} />
         <Route path="/kids" element={<MinistryPage ministryKey="kids" />} />
         <Route path="/youth" element={<MinistryPage ministryKey="youth" />} />
-        <Route path="/ladies" element={<MinistryPage ministryKey="ladies" />} />
-        <Route path="/gents" element={<MinistryPage ministryKey="gents" />} />
+        <Route path="/womens" element={<MinistryPage ministryKey="womens" />} />
+        <Route path="/mens" element={<MinistryPage ministryKey="mens" />} />
+        <Route path="/ladies" element={<Navigate to="/womens" replace />} />
+        <Route path="/gents" element={<Navigate to="/mens" replace />} />
         <Route
           path="/outreach"
           element={<MinistryPage ministryKey="outreach" />}

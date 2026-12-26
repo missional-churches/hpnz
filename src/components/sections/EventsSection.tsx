@@ -1,6 +1,12 @@
 import { useRef } from "react";
 import { Link } from "react-router-dom";
-import { ChevronLeft, ChevronRight, Clock, MapPin } from "lucide-react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faChevronLeft,
+  faChevronRight,
+  faClock,
+  faLocationDot,
+} from "@fortawesome/free-solid-svg-icons";
 import site from "../../data/site.json";
 
 export function EventsSection() {
@@ -34,25 +40,33 @@ export function EventsSection() {
               type="button"
               onClick={() => scrollByCard(-1)}
               aria-label="Scroll events left"
-              className="rounded-full border p-2 transition hover:opacity-80"
+              className="flex h-9 w-9 items-center justify-center rounded-full border transition hover:opacity-80"
               style={{
                 borderColor: "var(--color-border)",
                 backgroundColor: "var(--color-surface)",
               }}
             >
-              <ChevronLeft className="h-5 w-5" />
+              <FontAwesomeIcon
+                icon={faChevronLeft}
+                className="h-4 w-4"
+                aria-hidden="true"
+              />
             </button>
             <button
               type="button"
               onClick={() => scrollByCard(1)}
               aria-label="Scroll events right"
-              className="rounded-full border p-2 transition hover:opacity-80"
+              className="flex h-9 w-9 items-center justify-center rounded-full border transition hover:opacity-80"
               style={{
                 borderColor: "var(--color-border)",
                 backgroundColor: "var(--color-surface)",
               }}
             >
-              <ChevronRight className="h-5 w-5" />
+              <FontAwesomeIcon
+                icon={faChevronRight}
+                className="h-4 w-4"
+                aria-hidden="true"
+              />
             </button>
           </div>
         </div>
@@ -102,16 +116,20 @@ export function EventsSection() {
                 style={{ color: "var(--color-text-muted)" }}
               >
                 <p className="flex items-center gap-2">
-                  <MapPin
+                  <FontAwesomeIcon
+                    icon={faLocationDot}
                     className="h-4 w-4 shrink-0"
                     style={{ color: "var(--color-primary)" }}
+                    aria-hidden="true"
                   />
                   <span>{event.location}</span>
                 </p>
                 <p className="flex items-center gap-2">
-                  <Clock
+                  <FontAwesomeIcon
+                    icon={faClock}
                     className="h-4 w-4 shrink-0"
                     style={{ color: "var(--color-primary)" }}
+                    aria-hidden="true"
                   />
                   <span>{event.time}</span>
                 </p>
