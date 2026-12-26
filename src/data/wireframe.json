@@ -25,11 +25,6 @@
       "variant": "modern-scroll-snap"
     },
     {
-      "id": "plan-visit",
-      "component": "PlanVisitSection",
-      "variant": "map-and-directions"
-    },
-    {
       "id": "footer",
       "component": "Footer",
       "variant": "contact-socials-and-cta"
