@@ -34,7 +34,7 @@ export function HeroSection() {
         <img
           src="/assets/images/hpc-logo.svg"
           alt={`${site.siteName} logo`}
-          className="mx-auto mb-5 h-24 w-auto rounded-xl bg-white/95 p-2 shadow-md sm:h-28"
+          className="mx-auto mb-5 h-24 w-auto drop-shadow-md sm:h-28"
         />
         <p className="mb-3 text-xs font-semibold uppercase tracking-widest opacity-90">
           Hamilton, New Zealand

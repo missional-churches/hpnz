@@ -1,8 +1,10 @@
 {
   "siteName": "Hamilton Pentecostal Church",
   "shortName": "HPC NZ",
+  "foundingDate": "2016",
+  "languages": ["English", "Malayalam"],
   "domain": "https://hpcNzDomain9482.example.com",
-  "description": "Hamilton Pentecostal Church (HPC NZ) — Worship, community, and faith in Hamilton, New Zealand.",
+  "description": "Hamilton Pentecostal Church (HPC NZ) — One of the oldest Malayalam-speaking Pentecostal churches in Hamilton, New Zealand (established 2016). Worship, community, and faith.",
   "vision": {
     "heading": "Our Vision",
     "text": "To proclaim the Living God, worship Him in Spirit and truth, and raise committed followers of Jesus Christ who live in the freedom of God’s truth.",
@@ -247,6 +249,27 @@
         "Bible lessons and prayer",
         "Worship in a safe and joyful environment",
         "Fun activities for children"
+      ],
+      "weeklyMemoryVerse": {
+        "text": "I can do all things through Christ who strengthens me.",
+        "reference": "Philippians 4:13"
+      },
+      "weeklyLessonsByAge": [
+        {
+          "ageGroup": "Ages 3–5 (Preschool)",
+          "title": "God Made Everything Good",
+          "summary": "Learning about God's creation through simple stories, songs, and colouring."
+        },
+        {
+          "ageGroup": "Ages 6–9 (Primary)",
+          "title": "David Trusts God",
+          "summary": "Discovering how faith and courage help us face big challenges."
+        },
+        {
+          "ageGroup": "Ages 10–12 (Intermediate)",
+          "title": "Walking in God's Truth",
+          "summary": "Exploring how to live out Jesus' teachings at school and home."
+        }
       ],
       "image": "https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg?auto=compress&cs=tinysrgb&w=1400"
     },

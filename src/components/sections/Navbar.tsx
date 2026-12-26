@@ -71,7 +71,7 @@ export function Navbar() {
           <img
             src="/assets/images/hpc-logo.svg"
             alt={`${site.siteName} logo`}
-            className="h-9 w-auto rounded bg-white/95 p-0.5 shadow-sm"
+            className="h-9 w-auto"
           />
           <span>{site.shortName}</span>
         </Link>
