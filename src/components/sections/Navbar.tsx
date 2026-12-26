@@ -1,19 +1,52 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { Menu, X } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
 import site from "../../data/site.json";
 
-const NAV_LINKS = [
-  { to: "/kids", label: "Kids" },
-  { to: "/youth", label: "Youth" },
-  { to: "/seniors", label: "Seniors" },
+const MINISTRY_LINKS = [
+  { to: "/kids", label: "Kids Ministry" },
+  { to: "/youth", label: "Youth Ministry" },
+  { to: "/ladies", label: "Ladies Ministry" },
+  { to: "/gents", label: "Gents Ministry" },
+  { to: "/outreach", label: "Outreach Programs" },
+  { to: "/seniors", label: "Seniors Ministry" },
   { to: "/bible-study", label: "Bible Study" },
+];
+
+const NAV_LINKS = [
   { to: "/sermons", label: "Sermons" },
   { to: "/team", label: "Team" },
 ];
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
+  const [ministriesOpen, setMinistriesOpen] = useState(false);
+  const [mobileMinistriesOpen, setMobileMinistriesOpen] = useState(false);
+  const dropdownRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    function handleClickOutside(event: MouseEvent) {
+      if (
+        dropdownRef.current &&
+        !dropdownRef.current.contains(event.target as Node)
+      ) {
+        setMinistriesOpen(false);
+      }
+    }
+
+    function handleEscape(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        setMinistriesOpen(false);
+      }
+    }
+
+    document.addEventListener("mousedown", handleClickOutside);
+    document.addEventListener("keydown", handleEscape);
+    return () => {
+      document.removeEventListener("mousedown", handleClickOutside);
+      document.removeEventListener("keydown", handleEscape);
+    };
+  }, []);
 
   return (
     <header
@@ -38,6 +71,47 @@ export function Navbar() {
           className="hidden items-center gap-5 text-sm font-medium md:flex"
           style={{ color: "var(--color-text-muted)" }}
         >
+          <div className="relative" ref={dropdownRef}>
+            <button
+              type="button"
+              onClick={() => setMinistriesOpen((prev) => !prev)}
+              aria-expanded={ministriesOpen}
+              aria-haspopup="menu"
+              className="inline-flex items-center gap-1 hover:opacity-80"
+            >
+              <span>Ministries</span>
+              <ChevronDown
+                className={`h-4 w-4 transition-transform ${
+                  ministriesOpen ? "rotate-180" : ""
+                }`}
+              />
+            </button>
+
+            {ministriesOpen && (
+              <div
+                role="menu"
+                className="absolute left-0 mt-2 w-52 rounded-xl border py-2 shadow-lg"
+                style={{
+                  backgroundColor: "var(--color-surface)",
+                  borderColor: "var(--color-border)",
+                }}
+              >
+                {MINISTRY_LINKS.map((link) => (
+                  <Link
+                    key={link.to}
+                    to={link.to}
+                    role="menuitem"
+                    onClick={() => setMinistriesOpen(false)}
+                    className="block px-4 py-2 text-sm hover:opacity-80"
+                    style={{ color: "var(--color-text)" }}
+                  >
+                    {link.label}
+                  </Link>
+                ))}
+              </div>
+            )}
+          </div>
+
           {NAV_LINKS.map((link) => (
             <Link key={link.to} to={link.to} className="hover:opacity-80">
               {link.label}
@@ -88,6 +162,44 @@ export function Navbar() {
             className="flex flex-col gap-3 text-sm font-medium"
             style={{ color: "var(--color-text)" }}
           >
+            <li>
+              <button
+                type="button"
+                onClick={() => setMobileMinistriesOpen((prev) => !prev)}
+                aria-expanded={mobileMinistriesOpen}
+                className="flex w-full items-center justify-between rounded-lg px-2 py-1.5 text-left hover:opacity-80"
+              >
+                <span>Ministries</span>
+                <ChevronDown
+                  className={`h-4 w-4 transition-transform ${
+                    mobileMinistriesOpen ? "rotate-180" : ""
+                  }`}
+                />
+              </button>
+              {mobileMinistriesOpen && (
+                <ul
+                  className="mt-1 ml-3 flex flex-col gap-1 border-l pl-3"
+                  style={{ borderColor: "var(--color-border)" }}
+                >
+                  {MINISTRY_LINKS.map((link) => (
+                    <li key={link.to}>
+                      <Link
+                        to={link.to}
+                        onClick={() => {
+                          setOpen(false);
+                          setMobileMinistriesOpen(false);
+                        }}
+                        className="block rounded-lg px-2 py-1.5 text-sm hover:opacity-80"
+                        style={{ color: "var(--color-text-muted)" }}
+                      >
+                        {link.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </li>
+
             {NAV_LINKS.map((link) => (
               <li key={link.to}>
                 <Link

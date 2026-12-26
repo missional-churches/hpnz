@@ -47,6 +47,11 @@ export function Footer() {
               </a>
             </li>
             <li>
+              <a href="/ministries" className="hover:underline">
+                Ministries
+              </a>
+            </li>
+            <li>
               <a href="/team" className="hover:underline">
                 Team
               </a>

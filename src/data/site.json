@@ -75,13 +75,28 @@
     },
     {
       "path": "/kids",
-      "title": "Kids Ministry",
-      "description": "A safe, joyful place where children discover God’s love."
+      "title": "Kids Ministry – Sunday School",
+      "description": "Nurturing young hearts in the love of Christ through Bible lessons, worship, prayer, and fun activities."
     },
     {
       "path": "/youth",
-      "title": "Youth Ministry",
-      "description": "Helping young people grow in faith, friendship, and purpose."
+      "title": "Youth Ministry – Youth Meetings",
+      "description": "Faith. Purpose. Next Generation. Building the next generation in faith, fellowship, and leadership."
+    },
+    {
+      "path": "/ladies",
+      "title": "Ladies Ministry – Ladies Meetings",
+      "description": "Encouraging women to grow in faith and fellowship through prayer, God’s Word, and mutual support."
+    },
+    {
+      "path": "/gents",
+      "title": "Gents Ministry – Gents Meetings",
+      "description": "Building strong, faith-filled men who lead with integrity through fellowship, prayer, and the study of God’s Word."
+    },
+    {
+      "path": "/outreach",
+      "title": "Outreach Programs",
+      "description": "Sharing the love of Christ with our community through evangelism, prayer, and acts of compassion."
     },
     {
       "path": "/seniors",
@@ -129,31 +144,73 @@
   "ministries": {
     "kids": {
       "slug": "kids",
-      "title": "Kids Ministry",
-      "tagline": "A safe, joyful place where children discover God’s love.",
-      "schedule": "Sundays at 10:30 AM (during the main service)",
-      "location": "Kids Hall, 47 Lewis Street, Glenview",
-      "description": "Through Bible stories, worship, crafts, and games, our Kids Ministry helps children build a strong foundation of faith in a warm and caring environment.",
+      "title": "Kids Ministry – Sunday School",
+      "tagline": "Growing Together in Faith, Fellowship, and Service",
+      "schedule": "Every Sunday at 9:15 AM",
+      "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton 3206",
+      "description": "Nurturing young hearts in the love of Christ through Bible lessons, worship, prayer, and fun activities in a safe and joyful environment.",
       "highlights": [
-        "Age-appropriate Bible lessons and memory verses",
-        "Safe check-in and trained volunteer team",
-        "Fun games, worship songs, and creative crafts"
+        "Bible lessons and prayer",
+        "Worship in a safe and joyful environment",
+        "Fun activities for children"
       ],
       "image": "https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg?auto=compress&cs=tinysrgb&w=1400"
     },
     "youth": {
       "slug": "youth",
-      "title": "Youth Ministry",
-      "tagline": "Helping young people grow in faith, friendship, and purpose.",
-      "schedule": "Fridays at 7:00 PM – 9:00 PM",
-      "location": "Youth Hall, 47 Lewis Street, Glenview",
-      "description": "A welcoming space for teens and young adults to connect, worship, ask real questions about life and faith, and support one another.",
+      "title": "Youth Ministry – Youth Meetings",
+      "tagline": "Faith. Purpose. Next Generation.",
+      "schedule": "Once every month",
+      "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton 3206",
+      "description": "Building the next generation by encouraging faith, fellowship, leadership, and a Christ-centred life.",
       "highlights": [
-        "Dynamic worship and relevant Bible teaching",
-        "Small group discussions and mentoring",
-        "Games, outings, and community service projects"
+        "Encouraging faith and fellowship",
+        "Developing leadership",
+        "Living a Christ-centred life"
       ],
       "image": "https://images.pexels.com/photos/764681/pexels-photo-764681.jpeg?auto=compress&cs=tinysrgb&w=1400"
+    },
+    "ladies": {
+      "slug": "ladies",
+      "title": "Ladies Ministry – Ladies Meetings",
+      "tagline": "Growing Together in Faith, Fellowship, and Service",
+      "schedule": "Once every month",
+      "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton 3206",
+      "description": "Encouraging women to grow in faith and fellowship through prayer, God’s Word, and mutual support in a caring and uplifting environment.",
+      "highlights": [
+        "Prayer and God’s Word",
+        "Mutual support and fellowship",
+        "A caring and uplifting environment"
+      ],
+      "image": ""
+    },
+    "gents": {
+      "slug": "gents",
+      "title": "Gents Ministry – Gents Meetings",
+      "tagline": "Growing Together in Faith, Fellowship, and Service",
+      "schedule": "Once every month",
+      "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton 3206",
+      "description": "Building strong, faith-filled men who lead with integrity through fellowship, prayer, and the study of God’s Word.",
+      "highlights": [
+        "Fellowship and prayer",
+        "Study of God’s Word",
+        "Leading with integrity"
+      ],
+      "image": ""
+    },
+    "outreach": {
+      "slug": "outreach",
+      "title": "Outreach Programs",
+      "tagline": "Growing Together in Faith, Fellowship, and Service",
+      "schedule": "Contact us for upcoming outreach dates",
+      "location": "Hamilton & surrounding community",
+      "description": "Sharing the love of Christ with our community through evangelism, prayer, and acts of compassion—serving those in need and spreading the Gospel.",
+      "highlights": [
+        "Evangelism and spreading the Gospel",
+        "Prayer for our community",
+        "Acts of compassion and serving those in need"
+      ],
+      "image": ""
     },
     "seniors": {
       "slug": "seniors",
