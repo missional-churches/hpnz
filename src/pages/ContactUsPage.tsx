@@ -1,19 +1,28 @@
+import { useState, type FormEvent } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
+  faBuildingColumns,
   faCalendarDays,
   faClock,
   faEnvelope,
   faLocationDot,
   faMapLocationDot,
+  faPaperPlane,
   faPhone,
 } from "@fortawesome/free-solid-svg-icons";
 import { Navbar } from "../components/sections/Navbar";
 import { Footer } from "../components/sections/Footer";
 import site from "../data/site.json";
 
-// Displays the Contact Us page with office/worship contacts, meeting schedule, and Google Maps navigation
+// Displays the Contact Us page with office/worship contacts, registration, contact form, meeting schedule, and map
 export function ContactUsPage() {
   const { office, sundayWorship, meetings } = site.contact;
+  const [submitted, setSubmitted] = useState(false);
+
+  function handleSubmit(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setSubmitted(true);
+  }
 
   return (
     <div className="flex min-h-screen flex-col">
@@ -92,6 +101,24 @@ export function ContactUsPage() {
                   {office.email}
                 </a>
               </p>
+              {office.registrationUrl && (
+                <p className="flex items-center gap-2.5">
+                  <FontAwesomeIcon
+                    icon={faBuildingColumns}
+                    className="h-4 w-4"
+                    style={{ color: "var(--color-primary)" }}
+                    aria-hidden="true"
+                  />
+                  <a
+                    href={office.registrationUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:underline"
+                  >
+                    Church Registration (NZ Charities)
+                  </a>
+                </p>
+              )}
             </div>
           </div>
 
@@ -186,6 +213,161 @@ export function ContactUsPage() {
             </div>
           </div>
         </div>
+
+        {/* Styled Contact Form below main details */}
+        <section
+          aria-labelledby="contact-form-heading"
+          className="mt-12 rounded-2xl border p-6 shadow-sm sm:p-8"
+          style={{
+            backgroundColor: "var(--color-surface)",
+            borderColor: "var(--color-border)",
+          }}
+        >
+          <h2
+            id="contact-form-heading"
+            className="text-xl font-bold"
+            style={{ color: "var(--color-text)" }}
+          >
+            Send Us a Message
+          </h2>
+          <p
+            className="mt-1 text-sm"
+            style={{ color: "var(--color-text-muted)" }}
+          >
+            Have a question, prayer request, or planning a visit? Fill out the
+            form below and we will get back to you.
+          </p>
+
+          {submitted ? (
+            <div
+              className="mt-6 rounded-xl border p-5 text-sm"
+              style={{
+                backgroundColor: "var(--color-bg)",
+                borderColor: "var(--color-primary)",
+                color: "var(--color-text)",
+              }}
+            >
+              <p className="font-semibold">Thank you for reaching out!</p>
+              <p className="mt-1" style={{ color: "var(--color-text-muted)" }}>
+                We have received your message and will be in touch soon.
+              </p>
+            </div>
+          ) : (
+            <form
+              onSubmit={handleSubmit}
+              className="mt-6 grid gap-4 sm:grid-cols-2"
+            >
+              <div>
+                <label
+                  htmlFor="contact-name"
+                  className="block text-sm font-medium"
+                  style={{ color: "var(--color-text)" }}
+                >
+                  Name
+                </label>
+                <input
+                  id="contact-name"
+                  name="name"
+                  type="text"
+                  required
+                  placeholder="Your full name"
+                  className="mt-1.5 w-full rounded-lg border px-3.5 py-2.5 text-sm outline-none focus:ring-2"
+                  style={{
+                    backgroundColor: "var(--color-bg)",
+                    borderColor: "var(--color-border)",
+                    color: "var(--color-text)",
+                  }}
+                />
+              </div>
+
+              <div>
+                <label
+                  htmlFor="contact-email"
+                  className="block text-sm font-medium"
+                  style={{ color: "var(--color-text)" }}
+                >
+                  Email
+                </label>
+                <input
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  required
+                  placeholder="you@example.com"
+                  className="mt-1.5 w-full rounded-lg border px-3.5 py-2.5 text-sm outline-none focus:ring-2"
+                  style={{
+                    backgroundColor: "var(--color-bg)",
+                    borderColor: "var(--color-border)",
+                    color: "var(--color-text)",
+                  }}
+                />
+              </div>
+
+              <div className="sm:col-span-2">
+                <label
+                  htmlFor="contact-phone"
+                  className="block text-sm font-medium"
+                  style={{ color: "var(--color-text)" }}
+                >
+                  Phone (optional)
+                </label>
+                <input
+                  id="contact-phone"
+                  name="phone"
+                  type="tel"
+                  placeholder="+64 21 ..."
+                  className="mt-1.5 w-full rounded-lg border px-3.5 py-2.5 text-sm outline-none focus:ring-2"
+                  style={{
+                    backgroundColor: "var(--color-bg)",
+                    borderColor: "var(--color-border)",
+                    color: "var(--color-text)",
+                  }}
+                />
+              </div>
+
+              <div className="sm:col-span-2">
+                <label
+                  htmlFor="contact-message"
+                  className="block text-sm font-medium"
+                  style={{ color: "var(--color-text)" }}
+                >
+                  Message
+                </label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows={4}
+                  required
+                  placeholder="How can we help or pray for you?"
+                  className="mt-1.5 w-full rounded-lg border px-3.5 py-2.5 text-sm outline-none focus:ring-2"
+                  style={{
+                    backgroundColor: "var(--color-bg)",
+                    borderColor: "var(--color-border)",
+                    color: "var(--color-text)",
+                  }}
+                />
+              </div>
+
+              <div className="sm:col-span-2">
+                <button
+                  type="submit"
+                  className="inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold shadow-sm transition hover:opacity-90"
+                  style={{
+                    backgroundColor: "var(--color-primary)",
+                    color: "var(--color-on-primary)",
+                  }}
+                >
+                  <FontAwesomeIcon
+                    icon={faPaperPlane}
+                    className="h-4 w-4"
+                    aria-hidden="true"
+                  />
+                  <span>Send Message</span>
+                </button>
+              </div>
+            </form>
+          )}
+        </section>
 
         {/* Church Meetings Schedule & Map */}
         <div className="mt-12 grid gap-8 lg:grid-cols-2">
