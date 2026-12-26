@@ -20,6 +20,11 @@
       "variant": "youtube-2click-facade"
     },
     {
+      "id": "gallery",
+      "component": "GallerySection",
+      "variant": "modern-scroll-snap"
+    },
+    {
       "id": "plan-visit",
       "component": "PlanVisitSection",
       "variant": "map-and-directions"

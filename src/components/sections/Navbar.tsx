@@ -19,6 +19,7 @@ const MINISTRY_LINKS = [
 ];
 
 const NAV_LINKS = [
+  { to: "/new-here", label: "New Here" },
   { to: "/sermons", label: "Sermons" },
   { to: "/about-us", label: "About Us" },
   { to: "/contact-us", label: "Contact Us" },

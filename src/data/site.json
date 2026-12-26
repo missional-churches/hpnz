@@ -2,7 +2,7 @@
   "siteName": "Hamilton Pentecostal Church",
   "shortName": "HPC NZ",
   "foundingDate": "2016",
-  "languages": ["English", "Malayalam"],
+  "languages": ["Malayalam"],
   "domain": "https://hpcNzDomain9482.example.com",
   "description": "Hamilton Pentecostal Church (HPC NZ) — One of the oldest Malayalam-speaking Pentecostal churches in Hamilton, New Zealand (established 2016). Worship, community, and faith.",
   "vision": {
@@ -129,6 +129,33 @@
       "path": "/contact-us",
       "title": "Contact Us",
       "description": "Plan a visit, get directions, view service times, and contact Hamilton Pentecostal Church (HPC NZ)."
+    },
+    {
+      "path": "/new-here",
+      "title": "New Here",
+      "description": "First time visiting Hamilton Pentecostal Church? Learn what to expect at our Malayalam worship service."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/assets/images/hero.jpg",
+      "alt": "Sunday worship gathering at Hamilton Pentecostal Church",
+      "caption": "Sunday Malayalam Worship"
+    },
+    {
+      "src": "https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Children learning together in Sunday School",
+      "caption": "Kids Sunday School"
+    },
+    {
+      "src": "https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Church family fellowship and community",
+      "caption": "Fellowship & Community"
+    },
+    {
+      "src": "https://images.pexels.com/photos/2774556/pexels-photo-2774556.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "alt": "Prayer and worship in the sanctuary",
+      "caption": "Prayer & Intercession"
     }
   ],
   "contact": {

@@ -5,6 +5,7 @@ import { HeroSection } from "../components/sections/HeroSection";
 import { EventsSection } from "../components/sections/EventsSection";
 import { VisionSection } from "../components/sections/VisionSection";
 import { LiveStreamSection } from "../components/sections/LiveStreamSection";
+import { GallerySection } from "../components/sections/GallerySection";
 import { PlanVisitSection } from "../components/sections/PlanVisitSection";
 import { Footer } from "../components/sections/Footer";
 
@@ -14,6 +15,7 @@ const SECTION_MAP: Record<string, ComponentType> = {
   EventsSection,
   VisionSection,
   LiveStreamSection,
+  GallerySection,
   PlanVisitSection,
   Footer,
 };
