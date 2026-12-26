@@ -1,17 +1,18 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-  ArrowLeft,
-  BookOpen,
-  CheckCircle2,
-  Compass,
-  Eye,
-  HeartHandshake,
-  Shield,
-  User,
-  UserCheck,
-  Users,
-} from "lucide-react";
+  faArrowLeft,
+  faBookOpen,
+  faCircleCheck,
+  faCompass,
+  faEye,
+  faHandshake,
+  faShieldHalved,
+  faUser,
+  faUserCheck,
+  faUsers,
+} from "@fortawesome/free-solid-svg-icons";
 import { Navbar } from "../components/sections/Navbar";
 import { Footer } from "../components/sections/Footer";
 import site from "../data/site.json";
@@ -51,7 +52,7 @@ function LeaderCard({ leader, index }: { leader: LeaderEntry; index: number }) {
         }}
         aria-hidden="true"
       >
-        <User className="h-4 w-4" />
+        <FontAwesomeIcon icon={faUser} className="h-4 w-4" aria-hidden="true" />
       </div>
       <div className="min-w-0">
         <p
@@ -119,7 +120,12 @@ export function AboutUsPage() {
               className="inline-flex w-fit items-center gap-2 text-sm font-medium hover:underline"
               style={{ color: "var(--color-primary)" }}
             >
-              <ArrowLeft className="h-4 w-4" /> Back to Home
+              <FontAwesomeIcon
+                icon={faArrowLeft}
+                className="h-3.5 w-3.5"
+                aria-hidden="true"
+              />{" "}
+              Back to Home
             </Link>
 
             <nav
@@ -153,7 +159,9 @@ export function AboutUsPage() {
             }}
           >
             <div className="flex items-center gap-2.5">
-              <BookOpen
+              <FontAwesomeIcon
+                icon={faBookOpen}
+                aria-hidden="true"
                 className="h-5 w-5 shrink-0"
                 style={{ color: "var(--color-primary)" }}
               />
@@ -209,7 +217,9 @@ export function AboutUsPage() {
             >
               <div>
                 <div className="flex items-center gap-2.5">
-                  <Compass
+                  <FontAwesomeIcon
+                    icon={faCompass}
+                    aria-hidden="true"
                     className="h-5 w-5 shrink-0"
                     style={{ color: "var(--color-primary)" }}
                   />
@@ -235,8 +245,10 @@ export function AboutUsPage() {
                       className="flex items-start gap-2.5 text-sm leading-relaxed sm:text-base"
                       style={{ color: "var(--color-text)" }}
                     >
-                      <CheckCircle2
-                        className="mt-0.5 h-5 w-5 shrink-0"
+                      <FontAwesomeIcon
+                        icon={faCircleCheck}
+                        aria-hidden="true"
+                        className="mt-1 h-4 w-4 shrink-0"
                         style={{ color: "var(--color-primary)" }}
                       />
                       <span>{point}</span>
@@ -275,7 +287,9 @@ export function AboutUsPage() {
             >
               <div>
                 <div className="flex items-center gap-2.5">
-                  <Eye
+                  <FontAwesomeIcon
+                    icon={faEye}
+                    aria-hidden="true"
                     className="h-5 w-5 shrink-0"
                     style={{ color: "var(--color-primary)" }}
                   />
@@ -348,14 +362,20 @@ export function AboutUsPage() {
                     className="flex h-full min-h-[240px] items-center justify-center"
                     style={{ color: "var(--color-primary)" }}
                   >
-                    <UserCheck className="h-16 w-16 opacity-60" />
+                    <FontAwesomeIcon
+                      icon={faUserCheck}
+                      className="text-6xl opacity-60"
+                      aria-hidden="true"
+                    />
                   </div>
                 )}
               </div>
 
               <div className="p-8 sm:p-10 md:col-span-7">
                 <div className="flex items-center gap-2.5">
-                  <UserCheck
+                  <FontAwesomeIcon
+                    icon={faUserCheck}
+                    aria-hidden="true"
                     className="h-5 w-5 shrink-0"
                     style={{ color: "var(--color-primary)" }}
                   />
@@ -400,7 +420,9 @@ export function AboutUsPage() {
           >
             <div>
               <div className="flex items-center gap-2.5">
-                <Users
+                <FontAwesomeIcon
+                  icon={faUsers}
+                  aria-hidden="true"
                   className="h-5 w-5 shrink-0"
                   style={{ color: "var(--color-primary)" }}
                 />
@@ -425,7 +447,9 @@ export function AboutUsPage() {
                 className="flex items-center gap-2 text-lg font-bold"
                 style={{ color: "var(--color-text)" }}
               >
-                <HeartHandshake
+                <FontAwesomeIcon
+                  icon={faHandshake}
+                  aria-hidden="true"
                   className="h-4 w-4 shrink-0"
                   style={{ color: "var(--color-primary)" }}
                 />
@@ -447,7 +471,9 @@ export function AboutUsPage() {
                 className="flex items-center gap-2 text-lg font-bold"
                 style={{ color: "var(--color-text)" }}
               >
-                <Shield
+                <FontAwesomeIcon
+                  icon={faShieldHalved}
+                  aria-hidden="true"
                   className="h-4 w-4 shrink-0"
                   style={{ color: "var(--color-primary)" }}
                 />
@@ -469,7 +495,9 @@ export function AboutUsPage() {
                 className="flex items-center gap-2 text-lg font-bold"
                 style={{ color: "var(--color-text)" }}
               >
-                <Users
+                <FontAwesomeIcon
+                  icon={faUsers}
+                  aria-hidden="true"
                   className="h-4 w-4 shrink-0"
                   style={{ color: "var(--color-primary)" }}
                 />

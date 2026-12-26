@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { Play } from "lucide-react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faPlay } from "@fortawesome/free-solid-svg-icons";
 import site from "../../data/site.json";
 
 export function LiveStreamSection() {
@@ -48,7 +49,11 @@ export function LiveStreamSection() {
                 className="flex h-16 w-16 items-center justify-center rounded-full shadow-lg"
                 style={{ backgroundColor: "var(--color-primary)" }}
               >
-                <Play className="ml-1 h-7 w-7 fill-current" />
+                <FontAwesomeIcon
+                  icon={faPlay}
+                  className="ml-1 text-2xl"
+                  aria-hidden="true"
+                />
               </span>
               <span className="text-sm font-medium">
                 Click to load YouTube stream (privacy-friendly)

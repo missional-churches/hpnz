@@ -1,8 +1,30 @@
 import { Link } from "react-router-dom";
-import { ArrowLeft, Calendar, CheckCircle2, MapPin } from "lucide-react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faArrowLeft,
+  faArrowRight,
+  faBookOpen,
+  faChild,
+  faHandHoldingHeart,
+  faHandshake,
+  faHeart,
+  faPeopleGroup,
+  faUsers,
+  type IconDefinition,
+} from "@fortawesome/free-solid-svg-icons";
 import { Navbar } from "../components/sections/Navbar";
 import { Footer } from "../components/sections/Footer";
 import site from "../data/site.json";
+
+const MINISTRY_ICONS: Record<string, IconDefinition> = {
+  kids: faChild,
+  youth: faPeopleGroup,
+  womens: faHeart,
+  mens: faHandshake,
+  outreach: faHandHoldingHeart,
+  seniors: faUsers,
+  "bible-study": faBookOpen,
+};
 
 export function MinistriesPage() {
   const ministries = Object.values(site.ministries);
@@ -34,129 +56,108 @@ export function MinistriesPage() {
               Our Church Ministries
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-base opacity-95 drop-shadow-sm sm:text-lg">
-              Growing Together in Faith, Fellowship, and Service
+              Growing together in faith, fellowship, and service. Choose a
+              ministry below to explore times, location, and how to connect.
             </p>
           </div>
         </section>
 
-        <section className="relative z-10 mx-auto -mt-12 max-w-5xl space-y-8 px-4 pb-16">
+        <section className="relative z-10 mx-auto -mt-12 max-w-6xl space-y-8 px-4 pb-20">
           <Link
             to="/"
             className="inline-flex items-center gap-2 text-sm font-medium hover:underline"
             style={{ color: "var(--color-primary)" }}
           >
-            <ArrowLeft className="h-4 w-4" /> Back to Home
+            <FontAwesomeIcon
+              icon={faArrowLeft}
+              className="h-3.5 w-3.5"
+              aria-hidden="true"
+            />
+            Back to Home
           </Link>
 
-          <div className="grid gap-8">
-            {ministries.map((ministry) => (
-              <article
-                key={ministry.slug}
-                id={ministry.slug}
-                className="overflow-hidden rounded-2xl border p-8 shadow-sm"
-                style={{
-                  backgroundColor: "var(--color-surface)",
-                  borderColor: "var(--color-border)",
-                }}
-              >
-                <div className="flex flex-col gap-2">
-                  <h2
-                    className="text-2xl font-bold"
-                    style={{ color: "var(--color-text)" }}
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {ministries.map((ministry) => {
+              const icon = MINISTRY_ICONS[ministry.slug] ?? faUsers;
+              return (
+                <Link
+                  key={ministry.slug}
+                  to={`/${ministry.slug}`}
+                  className="group flex flex-col overflow-hidden rounded-2xl border shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md focus-visible:outline-none focus-visible:ring-2"
+                  style={{
+                    backgroundColor: "var(--color-surface)",
+                    borderColor: "var(--color-border)",
+                  }}
+                >
+                  <div
+                    className="relative flex aspect-[16/10] w-full items-center justify-center overflow-hidden"
+                    style={{ backgroundColor: "var(--color-primary-dark)" }}
                   >
-                    {ministry.title}
-                  </h2>
-                  {ministry.tagline && (
-                    <p
-                      className="text-sm font-medium"
-                      style={{ color: "var(--color-primary)" }}
+                    {ministry.image ? (
+                      <>
+                        <img
+                          src={ministry.image}
+                          alt={ministry.title}
+                          className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                          onError={(e) => {
+                            e.currentTarget.style.display = "none";
+                          }}
+                        />
+                        <div
+                          aria-hidden="true"
+                          className="pointer-events-none absolute inset-0"
+                          style={{
+                            background:
+                              "linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.35) 100%)",
+                          }}
+                        />
+                      </>
+                    ) : (
+                      <div
+                        className="flex h-full w-full items-center justify-center"
+                        style={{
+                          background:
+                            "linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%)",
+                          color: "var(--color-on-primary)",
+                        }}
+                      >
+                        <FontAwesomeIcon
+                          icon={icon}
+                          className="text-4xl opacity-90 transition duration-300 group-hover:scale-110"
+                          aria-hidden="true"
+                        />
+                      </div>
+                    )}
+                  </div>
+
+                  <div className="flex flex-1 flex-col p-6">
+                    <h2
+                      className="text-xl font-bold tracking-tight group-hover:underline"
+                      style={{ color: "var(--color-text)" }}
                     >
-                      {ministry.tagline}
-                    </p>
-                  )}
-                </div>
-
-                <div
-                  className="mt-5 grid gap-4 border-y py-4 sm:grid-cols-2"
-                  style={{ borderColor: "var(--color-border)" }}
-                >
-                  <p
-                    className="flex items-start gap-2.5 text-sm"
-                    style={{ color: "var(--color-text-muted)" }}
-                  >
-                    <Calendar
-                      className="mt-0.5 h-4 w-4 shrink-0"
-                      style={{ color: "var(--color-primary)" }}
-                    />
-                    <span>
-                      <strong
-                        className="block"
-                        style={{ color: "var(--color-text)" }}
-                      >
-                        When
-                      </strong>
-                      {ministry.schedule}
-                    </span>
-                  </p>
-                  <p
-                    className="flex items-start gap-2.5 text-sm"
-                    style={{ color: "var(--color-text-muted)" }}
-                  >
-                    <MapPin
-                      className="mt-0.5 h-4 w-4 shrink-0"
-                      style={{ color: "var(--color-primary)" }}
-                    />
-                    <span>
-                      <strong
-                        className="block"
-                        style={{ color: "var(--color-text)" }}
-                      >
-                        Where
-                      </strong>
-                      {ministry.location}
-                    </span>
-                  </p>
-                </div>
-
-                <p
-                  className="mt-5 text-base leading-relaxed"
-                  style={{ color: "var(--color-text)" }}
-                >
-                  {ministry.description}
-                </p>
-
-                <ul className="mt-5 space-y-2.5">
-                  {ministry.highlights.map((item) => (
-                    <li
-                      key={item}
-                      className="flex items-start gap-2.5 text-sm sm:text-base"
+                      {ministry.title}
+                    </h2>
+                    <p
+                      className="mt-2 line-clamp-2 flex-1 text-sm leading-relaxed"
                       style={{ color: "var(--color-text-muted)" }}
                     >
-                      <CheckCircle2
-                        className="mt-0.5 h-5 w-5 shrink-0"
-                        style={{ color: "var(--color-primary)" }}
+                      {ministry.description}
+                    </p>
+                    <span
+                      className="mt-5 inline-flex items-center gap-2 text-sm font-semibold"
+                      style={{ color: "var(--color-primary)" }}
+                    >
+                      Learn more
+                      <FontAwesomeIcon
+                        icon={faArrowRight}
+                        className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1"
+                        aria-hidden="true"
                       />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-
-                <div className="mt-6">
-                  <a
-                    href={site.socials.whatsapp}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-block rounded-lg px-5 py-2.5 text-sm font-semibold transition hover:opacity-90"
-                    style={{
-                      backgroundColor: "var(--color-primary)",
-                      color: "var(--color-on-primary)",
-                    }}
-                  >
-                    Get Connected
-                  </a>
-                </div>
-              </article>
-            ))}
+                    </span>
+                  </div>
+                </Link>
+              );
+            })}
           </div>
         </section>
       </main>

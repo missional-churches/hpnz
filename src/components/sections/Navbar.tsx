@@ -1,13 +1,18 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faBars,
+  faChevronDown,
+  faXmark,
+} from "@fortawesome/free-solid-svg-icons";
 import site from "../../data/site.json";
 
 const MINISTRY_LINKS = [
   { to: "/kids", label: "Kids Ministry" },
   { to: "/youth", label: "Youth Ministry" },
-  { to: "/ladies", label: "Ladies Ministry" },
-  { to: "/gents", label: "Gents Ministry" },
+  { to: "/womens", label: "Women's Ministry" },
+  { to: "/mens", label: "Men's Ministry" },
   { to: "/outreach", label: "Outreach Programs" },
   { to: "/seniors", label: "Seniors Ministry" },
   { to: "/bible-study", label: "Bible Study" },
@@ -80,10 +85,12 @@ export function Navbar() {
               className="inline-flex items-center gap-1 hover:opacity-80"
             >
               <span>Ministries</span>
-              <ChevronDown
-                className={`h-4 w-4 transition-transform ${
+              <FontAwesomeIcon
+                icon={faChevronDown}
+                className={`h-3.5 w-3.5 transition-transform ${
                   ministriesOpen ? "rotate-180" : ""
                 }`}
+                aria-hidden="true"
               />
             </button>
 
@@ -137,13 +144,17 @@ export function Navbar() {
             onClick={() => setOpen((prev) => !prev)}
             aria-label={open ? "Close navigation menu" : "Open navigation menu"}
             aria-expanded={open}
-            className="inline-flex items-center justify-center rounded-lg border p-2 md:hidden"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border md:hidden"
             style={{
               borderColor: "var(--color-border)",
               color: "var(--color-text)",
             }}
           >
-            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            <FontAwesomeIcon
+              icon={open ? faXmark : faBars}
+              className="h-4 w-4"
+              aria-hidden="true"
+            />
           </button>
         </div>
       </div>
@@ -170,10 +181,12 @@ export function Navbar() {
                 className="flex w-full items-center justify-between rounded-lg px-2 py-1.5 text-left hover:opacity-80"
               >
                 <span>Ministries</span>
-                <ChevronDown
-                  className={`h-4 w-4 transition-transform ${
+                <FontAwesomeIcon
+                  icon={faChevronDown}
+                  className={`h-3.5 w-3.5 transition-transform ${
                     mobileMinistriesOpen ? "rotate-180" : ""
                   }`}
+                  aria-hidden="true"
                 />
               </button>
               {mobileMinistriesOpen && (
