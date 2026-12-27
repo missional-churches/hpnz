@@ -19,7 +19,7 @@ export function GallerySection() {
   return (
     <section
       id="gallery"
-      className="animate-fade-up py-20"
+      className="animate-fade-up pt-10 pb-20"
       style={{
         background:
           "linear-gradient(to bottom, var(--color-bg) 0%, var(--color-surface) 20%, var(--color-surface) 80%, var(--color-bg) 100%)",

@@ -15,11 +15,6 @@
       "variant": "centered-statement"
     },
     {
-      "id": "live-stream",
-      "component": "LiveStreamSection",
-      "variant": "youtube-2click-facade"
-    },
-    {
       "id": "gallery",
       "component": "GallerySection",
       "variant": "modern-scroll-snap"
