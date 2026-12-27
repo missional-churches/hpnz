@@ -5,11 +5,15 @@ import {
   faWhatsapp,
   faYoutube,
 } from "@fortawesome/free-brands-svg-icons";
+import { useLocation } from "react-router-dom";
 import site from "../../data/site.json";
 
 const CURRENT_YEAR = new Date().getFullYear();
 
 export function Footer() {
+  // Only show the Google Maps link in the footer on the homepage.
+  const isHomePage = useLocation().pathname === "/";
+
   return (
     <footer
       id="footer"
@@ -29,6 +33,19 @@ export function Footer() {
             {site.siteName}
           </p>
           <p className="mt-2">{site.location.address}</p>
+          {isHomePage && (
+            <p className="mt-1">
+              <a
+                href={site.location.googleMapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:underline"
+                style={{ color: "var(--color-primary)" }}
+              >
+                navigate with Google maps -&gt;
+              </a>
+            </p>
+          )}
           <p className="mt-1">
             {site.location.city}, {site.location.country}
           </p>
@@ -47,11 +64,6 @@ export function Footer() {
             <li>
               <a href="/#vision" className="hover:underline">
                 Vision
-              </a>
-            </li>
-            <li>
-              <a href="/#live-stream" className="hover:underline">
-                Live Stream
               </a>
             </li>
             <li>
