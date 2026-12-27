@@ -57,12 +57,6 @@ export function HeroSection() {
           >
             Upcoming Events
           </a>
-          <a
-            href="#live-stream"
-            className="rounded-lg border border-white/60 bg-black/15 px-6 py-3 text-sm font-semibold backdrop-blur-sm transition hover:bg-white/20"
-          >
-            Watch Live
-          </a>
         </div>
       </div>
     </section>

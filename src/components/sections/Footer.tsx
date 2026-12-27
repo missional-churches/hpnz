@@ -67,11 +67,6 @@ export function Footer() {
               </a>
             </li>
             <li>
-              <a href="/#live-stream" className="hover:underline">
-                Live Stream
-              </a>
-            </li>
-            <li>
               <a href="/ministries" className="hover:underline">
                 Ministries
               </a>
