@@ -21,5 +21,6 @@
 - [About Us](https://hpcNzDomain9482.example.com/about-us): Discover our story, mission, vision, Senior Pastor, and leadership team at Hamilton Pentecostal Church (HPC NZ).
 - [Contact Us](https://hpcNzDomain9482.example.com/contact-us): Plan a visit, get directions, view service times, and contact Hamilton Pentecostal Church (HPC NZ).
 - [New Here](https://hpcNzDomain9482.example.com/new-here): First time visiting Hamilton Pentecostal Church? Learn what to expect at our Malayalam worship service.
+- [All Events](https://hpcNzDomain9482.example.com/events): Monthly calendar of upcoming church services and events at Hamilton Pentecostal Church (HPC NZ).
 
-Updated: 2026-12-26
+Updated: 2026-12-30

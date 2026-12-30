@@ -8,10 +8,14 @@ import {
 import { Navbar } from "../components/sections/Navbar";
 import { Footer } from "../components/sections/Footer";
 import site from "../data/site.json";
+import { getEventDateSlug } from "../utils/events";
 
 export function EventPage() {
-  const { slug } = useParams();
-  const event = site.events.find((e) => e.slug === slug);
+  const { dateSlug, slug } = useParams();
+  const lookup = dateSlug ?? slug;
+  const event = site.events.find(
+    (e) => getEventDateSlug(e) === lookup || e.slug === lookup,
+  );
 
   return (
     <div className="flex min-h-screen flex-col">
