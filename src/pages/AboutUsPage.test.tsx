@@ -48,6 +48,14 @@ describe("AboutUsPage", () => {
     expect(screen.getByText("Br. Saju Mathai and Family")).toBeInTheDocument();
     expect(screen.getAllByText("Name coming soon").length).toBeGreaterThan(0);
     expect(screen.getByText("Chairman")).toBeInTheDocument();
+    expect(screen.getByText("Saju Mathai")).toBeInTheDocument();
+    expect(screen.getByText("Secretary")).toBeInTheDocument();
+    expect(screen.getByText("Stefin K Francis")).toBeInTheDocument();
+    expect(screen.getByText("Treasurer")).toBeInTheDocument();
+    expect(screen.getByText("John Samuel")).toBeInTheDocument();
+    expect(screen.getByText("PRO")).toBeInTheDocument();
+    expect(screen.getByText("Libin Babu")).toBeInTheDocument();
+    expect(screen.queryByText("Joint Secretary")).not.toBeInTheDocument();
     expect(screen.getByText("Ministry & Other Leaders")).toBeInTheDocument();
   });
 
