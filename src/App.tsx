@@ -8,6 +8,7 @@ import {
 } from "react-router-dom";
 import { HomePage } from "./pages/HomePage";
 import { EventPage } from "./pages/EventPage";
+import { EventsPage } from "./pages/EventsPage";
 import { MinistriesPage } from "./pages/MinistriesPage";
 import { MinistryPage } from "./pages/MinistryPage";
 import { SermonsPage } from "./pages/SermonsPage";
@@ -43,6 +44,8 @@ export default function App() {
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<HomePage />} />
+        <Route path="/events" element={<EventsPage />} />
+        <Route path="/event/:dateSlug" element={<EventPage />} />
         <Route path="/events/:slug" element={<EventPage />} />
         <Route path="/ministries" element={<MinistriesPage />} />
         <Route path="/kids" element={<MinistryPage ministryKey="kids" />} />
