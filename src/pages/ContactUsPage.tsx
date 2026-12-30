@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faBuildingColumns,
@@ -12,6 +12,7 @@ import {
 import { Navbar } from "../components/sections/Navbar";
 import { Footer } from "../components/sections/Footer";
 import site from "../data/site.json";
+import { HCAPTCHA_SITE_KEY, loadHcaptchaScript } from "../utils/hcaptcha";
 
 // Google Form submission endpoint and field IDs for the Hamilton contact form
 const GOOGLE_FORM_ACTION_URL =
@@ -22,10 +23,40 @@ export function ContactUsPage() {
   const { office, sundayWorship } = site.contact;
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [hcaptchaToken, setHcaptchaToken] = useState<string | null>(null);
+  const hcaptchaRef = useRef<HTMLDivElement>(null);
+
+  // Render the hCaptcha widget when a site key is configured
+  useEffect(() => {
+    const siteKey = HCAPTCHA_SITE_KEY;
+    if (!siteKey || !hcaptchaRef.current) return;
+    let widgetId: string | undefined;
+    let cancelled = false;
+
+    loadHcaptchaScript()
+      .then(() => {
+        if (cancelled || !hcaptchaRef.current || !window.hcaptcha) return;
+        widgetId = window.hcaptcha.render(hcaptchaRef.current, {
+          sitekey: siteKey,
+          callback: (token: string) => setHcaptchaToken(token),
+          "expired-callback": () => setHcaptchaToken(null),
+          "error-callback": () => setHcaptchaToken(null),
+        });
+      })
+      .catch(() => {});
+
+    return () => {
+      cancelled = true;
+      if (widgetId && window.hcaptcha) {
+        window.hcaptcha.remove(widgetId);
+      }
+    };
+  }, []);
 
   // Sends the form fields to Google Forms in the background, then shows the thank-you message
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (HCAPTCHA_SITE_KEY && !hcaptchaToken) return;
     setSubmitting(true);
 
     const form = e.currentTarget;
@@ -35,6 +66,9 @@ export function ContactUsPage() {
     googleFormData.append("entry.1265018819", String(data.get("email") ?? ""));
     googleFormData.append("entry.1953050882", String(data.get("phone") ?? ""));
     googleFormData.append("entry.634842482", String(data.get("message") ?? ""));
+    if (hcaptchaToken) {
+      googleFormData.append("h-captcha-response", hcaptchaToken);
+    }
 
     try {
       await fetch(GOOGLE_FORM_ACTION_URL, {
@@ -370,10 +404,13 @@ export function ContactUsPage() {
                 />
               </div>
 
-              <div className="sm:col-span-2">
+              <div className="sm:col-span-2 space-y-4">
+                {HCAPTCHA_SITE_KEY && <div ref={hcaptchaRef} />}
                 <button
                   type="submit"
-                  disabled={submitting}
+                  disabled={
+                    submitting || (Boolean(HCAPTCHA_SITE_KEY) && !hcaptchaToken)
+                  }
                   className="inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold shadow-sm transition hover:opacity-90 disabled:opacity-60"
                   style={{
                     backgroundColor: "var(--color-primary)",
