@@ -64,17 +64,17 @@ export function Navbar() {
       }}
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
+        {/* Clicking the logo returns visitors to the home page */}
         <Link
           to="/"
-          className="flex items-center gap-2.5 text-lg font-bold tracking-tight"
-          style={{ color: "var(--color-primary)" }}
+          aria-label={`${site.siteName} — Home`}
+          className="flex shrink-0 items-center transition hover:opacity-90"
         >
           <img
             src="/assets/images/hpc-logo.svg"
             alt={`${site.siteName} logo`}
-            className="h-9 w-auto"
+            className="h-11 w-auto"
           />
-          <span>{site.shortName}</span>
         </Link>
 
         {/* Desktop navigation */}
