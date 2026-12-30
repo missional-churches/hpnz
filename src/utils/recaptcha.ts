@@ -39,6 +39,12 @@ function loadRecaptchaScript(siteKey: string): Promise<void> {
   return scriptPromise;
 }
 
+// Preload the reCAPTCHA v3 script on page mount so the badge appears
+export function preloadRecaptcha(): void {
+  if (!RECAPTCHA_SITE_KEY) return;
+  loadRecaptchaScript(RECAPTCHA_SITE_KEY).catch(() => {});
+}
+
 // Run reCAPTCHA v3 for a given form action and return the token (or null if no site key is set)
 export async function executeRecaptcha(action: string): Promise<string | null> {
   if (!RECAPTCHA_SITE_KEY) return null;

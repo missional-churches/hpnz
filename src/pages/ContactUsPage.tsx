@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faBuildingColumns,
@@ -12,7 +12,7 @@ import {
 import { Navbar } from "../components/sections/Navbar";
 import { Footer } from "../components/sections/Footer";
 import site from "../data/site.json";
-import { executeRecaptcha } from "../utils/recaptcha";
+import { executeRecaptcha, preloadRecaptcha } from "../utils/recaptcha";
 
 // Google Form submission endpoint and field IDs for the Hamilton contact form
 const GOOGLE_FORM_ACTION_URL =
@@ -23,6 +23,11 @@ export function ContactUsPage() {
   const { office, sundayWorship } = site.contact;
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+
+  // Load the reCAPTCHA v3 badge when the contact page opens
+  useEffect(() => {
+    preloadRecaptcha();
+  }, []);
 
   // Sends the form fields to Google Forms in the background, then shows the thank-you message
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
