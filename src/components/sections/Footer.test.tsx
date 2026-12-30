@@ -1,7 +1,6 @@
 import "@testing-library/jest-dom/vitest";
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
-import site from "../../data/site.json";
 import { Footer } from "./Footer";
 
 describe("Footer", () => {
@@ -15,7 +14,10 @@ describe("Footer", () => {
 
     // Check that the icon-only button links to Google Maps with a map pin icon
     const mapsLink = screen.getByRole("link", { name: "Google Maps" });
-    expect(mapsLink).toHaveAttribute("href", site.location.googleMapsUrl);
+    expect(mapsLink).toHaveAttribute(
+      "href",
+      "https://maps.app.goo.gl/WWpYhYJzvtmxchVg9?g_st=ac",
+    );
     expect(mapsLink.textContent).toBe("");
     expect(
       container.querySelector('svg[data-icon="map-location-dot"]'),
