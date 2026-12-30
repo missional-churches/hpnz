@@ -12,6 +12,7 @@ import {
 import { Navbar } from "../components/sections/Navbar";
 import { Footer } from "../components/sections/Footer";
 import site from "../data/site.json";
+import { executeRecaptcha } from "../utils/recaptcha";
 
 // Google Form submission endpoint and field IDs for the Hamilton contact form
 const GOOGLE_FORM_ACTION_URL =
@@ -37,6 +38,12 @@ export function ContactUsPage() {
     googleFormData.append("entry.634842482", String(data.get("message") ?? ""));
 
     try {
+      // Run reCAPTCHA v3 before submitting if configured
+      const recaptchaToken = await executeRecaptcha("contact_form");
+      if (recaptchaToken) {
+        googleFormData.append("g-recaptcha-response", recaptchaToken);
+      }
+
       await fetch(GOOGLE_FORM_ACTION_URL, {
         method: "POST",
         mode: "no-cors",
@@ -387,6 +394,30 @@ export function ContactUsPage() {
                   />
                   <span>{submitting ? "Sending..." : "Send Message"}</span>
                 </button>
+                <p
+                  className="mt-3 text-xs"
+                  style={{ color: "var(--color-text-muted)" }}
+                >
+                  This site is protected by reCAPTCHA and the Google{" "}
+                  <a
+                    href="https://policies.google.com/privacy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline"
+                  >
+                    Privacy Policy
+                  </a>{" "}
+                  and{" "}
+                  <a
+                    href="https://policies.google.com/terms"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline"
+                  >
+                    Terms of Service
+                  </a>{" "}
+                  apply.
+                </p>
               </div>
             </form>
           )}
