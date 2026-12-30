@@ -568,6 +568,61 @@ export function AboutUsPage() {
               </Link>
             </div>
           </section>
+
+          {/* Charity Registration */}
+          <section
+            id="charity-registration"
+            className="rounded-2xl border p-8 shadow-sm"
+            style={{
+              backgroundColor: "var(--color-surface)",
+              borderColor: "var(--color-border)",
+            }}
+          >
+            <dl className="grid gap-6 sm:grid-cols-3">
+              <div>
+                <dt
+                  className="text-xs font-semibold uppercase tracking-wider"
+                  style={{ color: "var(--color-text-muted)" }}
+                >
+                  Legal name of the Charity:
+                </dt>
+                <dd
+                  className="mt-1 text-base font-semibold"
+                  style={{ color: "var(--color-text)" }}
+                >
+                  Hamilton Pentecostal Church Incorporated
+                </dd>
+              </div>
+              <div>
+                <dt
+                  className="text-xs font-semibold uppercase tracking-wider"
+                  style={{ color: "var(--color-text-muted)" }}
+                >
+                  Registration number:
+                </dt>
+                <dd
+                  className="mt-1 text-base font-semibold"
+                  style={{ color: "var(--color-text)" }}
+                >
+                  CC53103
+                </dd>
+              </div>
+              <div>
+                <dt
+                  className="text-xs font-semibold uppercase tracking-wider"
+                  style={{ color: "var(--color-text-muted)" }}
+                >
+                  NZBN number:
+                </dt>
+                <dd
+                  className="mt-1 text-base font-semibold"
+                  style={{ color: "var(--color-text)" }}
+                >
+                  9429043315567
+                </dd>
+              </div>
+            </dl>
+          </section>
         </div>
       </main>
       <Footer />
