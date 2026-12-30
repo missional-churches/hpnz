@@ -1,4 +1,4 @@
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faBuildingColumns,
@@ -12,7 +12,7 @@ import {
 import { Navbar } from "../components/sections/Navbar";
 import { Footer } from "../components/sections/Footer";
 import site from "../data/site.json";
-import { executeRecaptcha, preloadRecaptcha } from "../utils/recaptcha";
+import { loadTurnstileScript, TURNSTILE_SITE_KEY } from "../utils/turnstile";
 
 // Google Form submission endpoint and field IDs for the Hamilton contact form
 const GOOGLE_FORM_ACTION_URL =
@@ -23,15 +23,40 @@ export function ContactUsPage() {
   const { office, sundayWorship } = site.contact;
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [turnstileToken, setTurnstileToken] = useState<string | null>(null);
+  const turnstileRef = useRef<HTMLDivElement>(null);
 
-  // Load the reCAPTCHA v3 badge when the contact page opens
+  // Render the Cloudflare Turnstile widget when a site key is configured
   useEffect(() => {
-    preloadRecaptcha();
+    const siteKey = TURNSTILE_SITE_KEY;
+    if (!siteKey || !turnstileRef.current) return;
+    let widgetId: string | undefined;
+    let cancelled = false;
+
+    loadTurnstileScript()
+      .then(() => {
+        if (cancelled || !turnstileRef.current || !window.turnstile) return;
+        widgetId = window.turnstile.render(turnstileRef.current, {
+          sitekey: siteKey,
+          callback: (token: string) => setTurnstileToken(token),
+          "expired-callback": () => setTurnstileToken(null),
+          "error-callback": () => setTurnstileToken(null),
+        });
+      })
+      .catch(() => {});
+
+    return () => {
+      cancelled = true;
+      if (widgetId && window.turnstile) {
+        window.turnstile.remove(widgetId);
+      }
+    };
   }, []);
 
   // Sends the form fields to Google Forms in the background, then shows the thank-you message
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (TURNSTILE_SITE_KEY && !turnstileToken) return;
     setSubmitting(true);
 
     const form = e.currentTarget;
@@ -41,14 +66,11 @@ export function ContactUsPage() {
     googleFormData.append("entry.1265018819", String(data.get("email") ?? ""));
     googleFormData.append("entry.1953050882", String(data.get("phone") ?? ""));
     googleFormData.append("entry.634842482", String(data.get("message") ?? ""));
+    if (turnstileToken) {
+      googleFormData.append("cf-turnstile-response", turnstileToken);
+    }
 
     try {
-      // Run reCAPTCHA v3 before submitting if configured
-      const recaptchaToken = await executeRecaptcha("contact_form");
-      if (recaptchaToken) {
-        googleFormData.append("g-recaptcha-response", recaptchaToken);
-      }
-
       await fetch(GOOGLE_FORM_ACTION_URL, {
         method: "POST",
         mode: "no-cors",
@@ -382,10 +404,14 @@ export function ContactUsPage() {
                 />
               </div>
 
-              <div className="sm:col-span-2">
+              <div className="sm:col-span-2 space-y-4">
+                {TURNSTILE_SITE_KEY && <div ref={turnstileRef} />}
                 <button
                   type="submit"
-                  disabled={submitting}
+                  disabled={
+                    submitting ||
+                    (Boolean(TURNSTILE_SITE_KEY) && !turnstileToken)
+                  }
                   className="inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold shadow-sm transition hover:opacity-90 disabled:opacity-60"
                   style={{
                     backgroundColor: "var(--color-primary)",
@@ -399,30 +425,6 @@ export function ContactUsPage() {
                   />
                   <span>{submitting ? "Sending..." : "Send Message"}</span>
                 </button>
-                <p
-                  className="mt-3 text-xs"
-                  style={{ color: "var(--color-text-muted)" }}
-                >
-                  This site is protected by reCAPTCHA and the Google{" "}
-                  <a
-                    href="https://policies.google.com/privacy"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="underline"
-                  >
-                    Privacy Policy
-                  </a>{" "}
-                  and{" "}
-                  <a
-                    href="https://policies.google.com/terms"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="underline"
-                  >
-                    Terms of Service
-                  </a>{" "}
-                  apply.
-                </p>
               </div>
             </form>
           )}
