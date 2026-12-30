@@ -170,6 +170,19 @@ export function Footer() {
       >
         <p className="text-xs">
           © {CURRENT_YEAR} {site.siteName}. All rights reserved.
+          <br />
+          <br />
+          <span style={{ color: "var(--color-text-muted)" }}>
+            created with love by{" "}
+            <a
+              href="https://missional.eu"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:opacity-80"
+            >
+              the missional company
+            </a>
+          </span>
         </p>
       </div>
     </footer>
