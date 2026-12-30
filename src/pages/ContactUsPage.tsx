@@ -12,7 +12,7 @@ import {
 import { Navbar } from "../components/sections/Navbar";
 import { Footer } from "../components/sections/Footer";
 import site from "../data/site.json";
-import { loadTurnstileScript, TURNSTILE_SITE_KEY } from "../utils/turnstile";
+import { HCAPTCHA_SITE_KEY, loadHcaptchaScript } from "../utils/hcaptcha";
 
 // Google Form submission endpoint and field IDs for the Hamilton contact form
 const GOOGLE_FORM_ACTION_URL =
@@ -23,32 +23,32 @@ export function ContactUsPage() {
   const { office, sundayWorship } = site.contact;
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
-  const [turnstileToken, setTurnstileToken] = useState<string | null>(null);
-  const turnstileRef = useRef<HTMLDivElement>(null);
+  const [hcaptchaToken, setHcaptchaToken] = useState<string | null>(null);
+  const hcaptchaRef = useRef<HTMLDivElement>(null);
 
-  // Render the Cloudflare Turnstile widget when a site key is configured
+  // Render the hCaptcha widget when a site key is configured
   useEffect(() => {
-    const siteKey = TURNSTILE_SITE_KEY;
-    if (!siteKey || !turnstileRef.current) return;
+    const siteKey = HCAPTCHA_SITE_KEY;
+    if (!siteKey || !hcaptchaRef.current) return;
     let widgetId: string | undefined;
     let cancelled = false;
 
-    loadTurnstileScript()
+    loadHcaptchaScript()
       .then(() => {
-        if (cancelled || !turnstileRef.current || !window.turnstile) return;
-        widgetId = window.turnstile.render(turnstileRef.current, {
+        if (cancelled || !hcaptchaRef.current || !window.hcaptcha) return;
+        widgetId = window.hcaptcha.render(hcaptchaRef.current, {
           sitekey: siteKey,
-          callback: (token: string) => setTurnstileToken(token),
-          "expired-callback": () => setTurnstileToken(null),
-          "error-callback": () => setTurnstileToken(null),
+          callback: (token: string) => setHcaptchaToken(token),
+          "expired-callback": () => setHcaptchaToken(null),
+          "error-callback": () => setHcaptchaToken(null),
         });
       })
       .catch(() => {});
 
     return () => {
       cancelled = true;
-      if (widgetId && window.turnstile) {
-        window.turnstile.remove(widgetId);
+      if (widgetId && window.hcaptcha) {
+        window.hcaptcha.remove(widgetId);
       }
     };
   }, []);
@@ -56,7 +56,7 @@ export function ContactUsPage() {
   // Sends the form fields to Google Forms in the background, then shows the thank-you message
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    if (TURNSTILE_SITE_KEY && !turnstileToken) return;
+    if (HCAPTCHA_SITE_KEY && !hcaptchaToken) return;
     setSubmitting(true);
 
     const form = e.currentTarget;
@@ -66,8 +66,8 @@ export function ContactUsPage() {
     googleFormData.append("entry.1265018819", String(data.get("email") ?? ""));
     googleFormData.append("entry.1953050882", String(data.get("phone") ?? ""));
     googleFormData.append("entry.634842482", String(data.get("message") ?? ""));
-    if (turnstileToken) {
-      googleFormData.append("cf-turnstile-response", turnstileToken);
+    if (hcaptchaToken) {
+      googleFormData.append("h-captcha-response", hcaptchaToken);
     }
 
     try {
@@ -405,12 +405,11 @@ export function ContactUsPage() {
               </div>
 
               <div className="sm:col-span-2 space-y-4">
-                {TURNSTILE_SITE_KEY && <div ref={turnstileRef} />}
+                {HCAPTCHA_SITE_KEY && <div ref={hcaptchaRef} />}
                 <button
                   type="submit"
                   disabled={
-                    submitting ||
-                    (Boolean(TURNSTILE_SITE_KEY) && !turnstileToken)
+                    submitting || (Boolean(HCAPTCHA_SITE_KEY) && !hcaptchaToken)
                   }
                   className="inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold shadow-sm transition hover:opacity-90 disabled:opacity-60"
                   style={{

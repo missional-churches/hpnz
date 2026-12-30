@@ -1,8 +1,8 @@
-// Helper for loading and rendering Cloudflare Turnstile on forms
+// Helper for loading and rendering hCaptcha on forms
 
 declare global {
   interface Window {
-    turnstile?: {
+    hcaptcha?: {
       render: (
         container: HTMLElement,
         options: {
@@ -17,28 +17,27 @@ declare global {
   }
 }
 
-export const TURNSTILE_SITE_KEY = import.meta.env.VITE_TURNSTILE_SITE_KEY as
+export const HCAPTCHA_SITE_KEY = import.meta.env.VITE_HCAPTCHA_SITE_KEY as
   string | undefined;
 
 let scriptPromise: Promise<void> | null = null;
 
-// Load the Cloudflare Turnstile script once when a site key is configured
-export function loadTurnstileScript(): Promise<void> {
+// Load the hCaptcha script once when a site key is configured
+export function loadHcaptchaScript(): Promise<void> {
   if (scriptPromise) return scriptPromise;
 
   scriptPromise = new Promise((resolve, reject) => {
-    if (window.turnstile) {
+    if (window.hcaptcha) {
       resolve();
       return;
     }
 
     const script = document.createElement("script");
-    script.src =
-      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+    script.src = "https://js.hcaptcha.com/1/api.js?render=explicit";
     script.async = true;
     script.defer = true;
     script.onload = () => resolve();
-    script.onerror = () => reject(new Error("Failed to load Turnstile"));
+    script.onerror = () => reject(new Error("Failed to load hCaptcha"));
     document.head.appendChild(script);
   });
 
