@@ -20,5 +20,12 @@ describe("Footer", () => {
     expect(
       container.querySelector('svg[data-icon="map-location-dot"]'),
     ).toBeInTheDocument();
+
+    // Check that the Instagram button links to the church Instagram profile
+    const instagramLink = screen.getByRole("link", { name: "Instagram" });
+    expect(instagramLink).toHaveAttribute(
+      "href",
+      "https://www.instagram.com/hamilton_pentecostal_church",
+    );
   });
 });
