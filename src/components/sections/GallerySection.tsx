@@ -90,13 +90,17 @@ export function GallerySection() {
             <figure
               key={item.caption}
               className="group relative aspect-[4/3] w-[82vw] shrink-0 snap-start overflow-hidden rounded-2xl border shadow-sm sm:w-[46vw] lg:w-[31%]"
-              style={{ borderColor: "var(--color-border)" }}
+              style={{
+                borderColor: "var(--color-border)",
+                backgroundColor: "var(--color-primary-dark)",
+              }}
             >
+              {/* Render carousel photos in black and white with a theme-based hero fade */}
               <img
                 src={item.src}
                 alt={item.alt}
                 loading="lazy"
-                className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                className="h-full w-full object-cover opacity-70 grayscale transition duration-500 group-hover:scale-105"
               />
               <figcaption
                 className="absolute inset-x-0 bottom-0 px-4 pt-10 pb-3 text-sm font-semibold text-white"
