@@ -3,7 +3,7 @@
   "shortName": "HPC NZ",
   "foundingDate": "2016",
   "languages": ["Malayalam"],
-  "domain": "https://hpcNzDomain9482.example.com",
+  "domain": "https://hpcnz.org",
   "description": "Hamilton Pentecostal Church (HPC NZ) — A Malayalam-speaking Pentecostal church in Hamilton, New Zealand. Worship, community, and faith.",
   "vision": {
     "heading": "Our Vision",
@@ -15,7 +15,7 @@
   },
   "liveStream": {
     "heading": "Live Stream Service",
-    "subtitle": "Join us live every Sunday at 10:30 AM NZST.",
+    "subtitle": "Join us live every Sunday at 10:00 AM NZST.",
     "youtubeId": "1aKIurxWxnM",
     "channelUrl": "https://www.youtube.com/@hpcNzDomain9482"
   },
@@ -40,7 +40,7 @@
       "year": "2026",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
       "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program available."
     },
     {
@@ -60,8 +60,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-10-01-2027",
@@ -70,8 +70,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-17-01-2027",
@@ -80,8 +80,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-24-01-2027",
@@ -90,8 +90,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-31-01-2027",
@@ -100,8 +100,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-07-02-2027",
@@ -110,8 +110,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-14-02-2027",
@@ -120,8 +120,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-21-02-2027",
@@ -130,8 +130,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-28-02-2027",
@@ -140,8 +140,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-07-03-2027",
@@ -150,8 +150,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-14-03-2027",
@@ -160,8 +160,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-21-03-2027",
@@ -170,8 +170,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-28-03-2027",
@@ -180,8 +180,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-04-04-2027",
@@ -190,8 +190,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-11-04-2027",
@@ -200,8 +200,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-18-04-2027",
@@ -210,8 +210,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-25-04-2027",
@@ -220,8 +220,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-02-05-2027",
@@ -230,8 +230,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-09-05-2027",
@@ -240,8 +240,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-16-05-2027",
@@ -250,8 +250,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-23-05-2027",
@@ -260,8 +260,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-30-05-2027",
@@ -270,8 +270,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-06-06-2027",
@@ -280,8 +280,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-13-06-2027",
@@ -290,8 +290,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-20-06-2027",
@@ -300,8 +300,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-27-06-2027",
@@ -310,8 +310,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-04-07-2027",
@@ -320,8 +320,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-11-07-2027",
@@ -330,8 +330,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-18-07-2027",
@@ -340,8 +340,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-25-07-2027",
@@ -350,8 +350,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-01-08-2027",
@@ -360,8 +360,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-08-08-2027",
@@ -370,8 +370,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-15-08-2027",
@@ -380,8 +380,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-22-08-2027",
@@ -390,8 +390,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-29-08-2027",
@@ -400,8 +400,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-05-09-2027",
@@ -410,8 +410,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-12-09-2027",
@@ -420,8 +420,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-19-09-2027",
@@ -430,8 +430,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-26-09-2027",
@@ -440,8 +440,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-03-10-2027",
@@ -450,8 +450,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-10-10-2027",
@@ -460,8 +460,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-17-10-2027",
@@ -470,8 +470,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-24-10-2027",
@@ -480,8 +480,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-31-10-2027",
@@ -490,8 +490,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-07-11-2027",
@@ -500,8 +500,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-14-11-2027",
@@ -510,8 +510,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-21-11-2027",
@@ -520,8 +520,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-28-11-2027",
@@ -530,8 +530,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-05-12-2027",
@@ -540,8 +540,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-12-12-2027",
@@ -550,8 +550,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-19-12-2027",
@@ -560,8 +560,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     },
     {
       "slug": "sunday-worship-service-26-12-2027",
@@ -570,8 +570,8 @@
       "year": "2027",
       "title": "Sunday Worship Service",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton",
-      "time": "9:00 AM – 1:00 PM (Sunday School 9:15 AM, Sunday Service 10:30 AM)",
-      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids program starts early at 9:15 AM."
+      "time": "9:00 AM – 1:00 PM (Kids Church / Sunday School 9:00 AM, Worship Service 10:00 AM)",
+      "description": "Join us for uplifting worship, an encouraging message, and fellowship. Kids Church (Sunday School) starts at 9:00 AM and Worship Service at 10:00 AM."
     }
   ],
   "routes": [
@@ -682,11 +682,11 @@
     "meetings": [
       {
         "name": "Sunday School",
-        "schedule": "Every Sunday at 9:15 AM"
+        "schedule": "Every Sunday at 9:00 AM"
       },
       {
         "name": "Sunday Service",
-        "schedule": "Every Sunday at 10:30 AM"
+        "schedule": "Every Sunday at 10:00 AM"
       },
       {
         "name": "Cottage Meeting",
@@ -822,7 +822,7 @@
       "slug": "kids",
       "title": "Kids Ministry – Sunday School",
       "tagline": "Growing Together in Faith, Fellowship, and Service",
-      "schedule": "Every Sunday at 9:15 AM",
+      "schedule": "Every Sunday at 9:00 AM",
       "location": "Waikato Chinese Community Centre, 47 Lewis Street, Glenview, Hamilton 3206",
       "description": "Nurturing young hearts in the love of Christ through Bible lessons, worship, prayer, and fun activities in a safe and joyful environment.",
       "highlights": [
