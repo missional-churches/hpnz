@@ -100,7 +100,7 @@ export function GallerySection() {
                 src={item.src}
                 alt={item.alt}
                 loading="lazy"
-                className="h-full w-full object-cover opacity-45 grayscale transition duration-500 group-hover:scale-105"
+                className="h-full w-full object-cover opacity-70 grayscale transition duration-500 group-hover:scale-105"
               />
               <figcaption
                 className="absolute inset-x-0 bottom-0 px-4 pt-10 pb-3 text-sm font-semibold text-white"
