@@ -114,8 +114,8 @@ function parseTime12h(
   return { hour, minute };
 }
 
-// Check if an event is happening today in NZ time, or within 8 hours of start
-// time when no end time is specified
+// Check if an event is within 4 hours before its start time to 8 hours after
+// its start time in NZ time (falls back to same NZ calendar day if no time)
 export function isEventTodayInNZ(
   event: ChurchEvent,
   now: Date = new Date(),
@@ -125,40 +125,24 @@ export function isEventTodayInNZ(
   const eventMonthIdx = MONTH_INDEX[event.month.toUpperCase()] ?? 0;
   const eventDay = Number(event.day);
 
-  // Highlight all day on the event's calendar date in NZ time
-  if (
+  const startTime = parseTime12h(event.time);
+  if (startTime) {
+    const startMs = Date.UTC(
+      eventYear,
+      eventMonthIdx,
+      eventDay,
+      startTime.hour,
+      startTime.minute,
+    );
+    const nzNowMs = Date.UTC(nz.year, nz.monthIdx, nz.day, nz.hour, nz.minute);
+    const hoursFromStart = (nzNowMs - startMs) / (1000 * 60 * 60);
+    return hoursFromStart >= -4 && hoursFromStart <= 8;
+  }
+
+  // Fallback: highlight all day on the event's calendar date in NZ time
+  return (
     nz.year === eventYear &&
     nz.monthIdx === eventMonthIdx &&
     nz.day === eventDay
-  ) {
-    return true;
-  }
-
-  // If no end time is specified, keep highlighted for 8 hours after start time
-  const hasEndTime = /[–-]\s*\d{1,2}:\d{2}\s*(AM|PM)/i.test(event.time);
-  if (!hasEndTime) {
-    const startTime = parseTime12h(event.time);
-    if (startTime) {
-      const startMs = Date.UTC(
-        eventYear,
-        eventMonthIdx,
-        eventDay,
-        startTime.hour,
-        startTime.minute,
-      );
-      const nzNowMs = Date.UTC(
-        nz.year,
-        nz.monthIdx,
-        nz.day,
-        nz.hour,
-        nz.minute,
-      );
-      const hoursSinceStart = (nzNowMs - startMs) / (1000 * 60 * 60);
-      if (hoursSinceStart >= 0 && hoursSinceStart <= 8) {
-        return true;
-      }
-    }
-  }
-
-  return false;
+  );
 }
