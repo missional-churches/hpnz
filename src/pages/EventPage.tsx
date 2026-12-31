@@ -8,7 +8,7 @@ import {
 import { Navbar } from "../components/sections/Navbar";
 import { Footer } from "../components/sections/Footer";
 import site from "../data/site.json";
-import { getEventDateSlug } from "../utils/events";
+import { getEventDateSlug, isEventTodayInNZ } from "../utils/events";
 
 export function EventPage() {
   const { dateSlug, slug } = useParams();
@@ -51,7 +51,11 @@ export function EventPage() {
           >
             <div
               className="text-6xl font-extrabold leading-none"
-              style={{ color: "var(--color-primary)" }}
+              style={{
+                color: isEventTodayInNZ(event)
+                  ? "var(--color-event-today)"
+                  : "var(--color-primary)",
+              }}
             >
               {event.day}
             </div>
@@ -61,7 +65,14 @@ export function EventPage() {
             >
               {event.month} {event.year}
             </div>
-            <h1 className="mt-6 text-3xl font-bold sm:text-4xl">
+            <h1
+              className="mt-6 text-3xl font-bold sm:text-4xl"
+              style={{
+                color: isEventTodayInNZ(event)
+                  ? "var(--color-event-today)"
+                  : "var(--color-text)",
+              }}
+            >
               {event.title}
             </h1>
             <div
