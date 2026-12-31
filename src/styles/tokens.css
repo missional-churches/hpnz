@@ -16,4 +16,5 @@
   --color-text-muted: hsl(208 12% 38%);
   --color-border: hsl(208 15% 86%);
   --color-ring: var(--color-primary-light);
+  --color-event-today: hsl(350 45% 42%);
 }
