@@ -12,6 +12,7 @@ import site from "../../data/site.json";
 import {
   getEventDateSlug,
   isEventGreyedOut,
+  isEventTodayInNZ,
   isWithinTwoWeeks,
 } from "../../utils/events";
 
@@ -104,6 +105,7 @@ export function EventsSection() {
         >
           {visibleEvents.map((event) => {
             const greyedOut = isEventGreyedOut(event);
+            const isToday = isEventTodayInNZ(event);
             const dateSlug = getEventDateSlug(event);
             return (
               <Link
@@ -123,7 +125,11 @@ export function EventsSection() {
                 >
                   <div
                     className="text-6xl font-extrabold leading-none tracking-tight"
-                    style={{ color: "var(--color-primary)" }}
+                    style={{
+                      color: isToday
+                        ? "var(--color-event-today)"
+                        : "var(--color-primary)",
+                    }}
                   >
                     {event.day}
                   </div>
@@ -137,7 +143,11 @@ export function EventsSection() {
 
                 <h3
                   className="mt-4 text-xl font-bold group-hover:underline"
-                  style={{ color: "var(--color-text)" }}
+                  style={{
+                    color: isToday
+                      ? "var(--color-event-today)"
+                      : "var(--color-text)",
+                  }}
                 >
                   {event.title}
                 </h3>

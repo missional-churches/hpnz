@@ -14,6 +14,7 @@ import {
   getEventDateSlug,
   isEventGreyedOut,
   isEventHidden,
+  isEventTodayInNZ,
 } from "../utils/events";
 
 // Group events by "MONTH YEAR" and then by week of the month (Week 1–5)
@@ -130,6 +131,7 @@ export function EventsPage() {
                       ([weekNum, weekEvents]) =>
                         weekEvents.map((event, idx) => {
                           const greyedOut = isEventGreyedOut(event);
+                          const isToday = isEventTodayInNZ(event);
                           const dateSlug = getEventDateSlug(event);
                           return (
                             <tr
@@ -147,7 +149,11 @@ export function EventsPage() {
                               </td>
                               <td
                                 className="whitespace-nowrap px-6 py-4 font-semibold"
-                                style={{ color: "var(--color-primary)" }}
+                                style={{
+                                  color: isToday
+                                    ? "var(--color-event-today)"
+                                    : "var(--color-primary)",
+                                }}
                               >
                                 {event.day} {event.month} {event.year}
                               </td>
@@ -155,7 +161,11 @@ export function EventsPage() {
                                 <Link
                                   to={`/event/${dateSlug}`}
                                   className="font-semibold hover:underline"
-                                  style={{ color: "var(--color-text)" }}
+                                  style={{
+                                    color: isToday
+                                      ? "var(--color-event-today)"
+                                      : "var(--color-text)",
+                                  }}
                                 >
                                   {event.title}
                                 </Link>
